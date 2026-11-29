@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-11-28
+# Cabaz extra — 2026-11-29
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md)
 
@@ -46,9 +46,9 @@ Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-11-28** (cobertura 54/54 = 100%), comparada com **2026-11-27**.
+Verificação da recolha de **2026-11-29** (cobertura 54/54 = 100%), comparada com **2026-11-28**.
 
 ✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 8 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 9 dia(s) registado(s).
