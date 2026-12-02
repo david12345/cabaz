@@ -19,6 +19,7 @@ São analisados em separado, cada um com totais, página e relatório próprios:
 |---|---|---|---|
 | **Cabaz de alimentos base** | 27 alimentos essenciais | [`docs/index.html`](docs/index.html) | [`RELATORIO.md`](RELATORIO.md) |
 | **Cabaz extra** | 18 produtos: álcool etílico 96%, gin Gordon's, sabonete Feno, iogurte grego natural, iogurte grego natural Oikos (4×110 g), salmão fumado, Becel sabor a manteiga, courgete, abóbora, alho francês, brócolos, couve-flor, nabos, salsa, coentros, framboesas, ervilhas congeladas, nozes | [`docs/extra.html`](docs/extra.html) | [`RELATORIO-extra.md`](RELATORIO-extra.md) |
+| **Cabaz de vinhos maduros** | 16 vinhos de mesa portugueses (12 tintos, 4 brancos; sem Vinho Verde) de 7 regiões: Alentejo, Douro, Dão, Bairrada, Tejo, Lisboa e Península de Setúbal. Cada vinho está fixado pela garrafa de 75 cl em cada loja; custo de referência = preço por garrafa | [`docs/vinhos.html`](docs/vinhos.html) | [`RELATORIO-vinhos.md`](RELATORIO-vinhos.md) |
 
 Para criar outro cabaz: acrescente-o em `[cabazes]` no `cabaz.toml` (ex.: `limpeza = "Cabaz de limpeza"`)
 e indique `cabaz = "limpeza"` nos respetivos `[[produto]]`. A página fica em `docs/limpeza.html`.

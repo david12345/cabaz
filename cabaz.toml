@@ -27,6 +27,7 @@ variacao_suspeita = 0.30
 [cabazes]
 base = "Cabaz de alimentos base"
 extra = "Cabaz extra"
+vinhos = "Cabaz de vinhos maduros"
 
 [[produto]]
 nome = "Leite UHT meio-gordo"
@@ -372,3 +373,153 @@ incluir = ["noz"]
 excluir = ["pecan", "chile", "moscada", "iogurte", "doce", "pure", "pao", "bolo", "bio", "mistura", "caju", "amendoa", "avela"]
 unidade = "kg"
 
+
+# ---------------------------------------------------------------------------
+# Cabaz de vinhos maduros (vinhos de mesa portugueses, sem Vinho Verde)
+# Cada vinho está fixado pelo código do produto em cada loja (garrafa de 75 cl),
+# para comparar sempre a mesma garrafa. Custo de referência = preço por garrafa.
+# ---------------------------------------------------------------------------
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Monte Velho tinto (Alentejo)"
+procura = "monte velho"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "2051005", pingodoce = "14765", auchan = "22096" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Porta da Ravessa tinto (Alentejo)"
+procura = "porta da ravessa"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "5337465", pingodoce = "526044", auchan = "31825" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Marquês de Borba tinto (Alentejo)"
+procura = "marques de borba"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "4290913", pingodoce = "289391", auchan = "371490" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Esporão Reserva tinto (Alentejo)"
+procura = "esporao reserva"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "5409751", pingodoce = "62434", auchan = "22083" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Papa Figos tinto (Douro)"
+procura = "papa figos"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "4952282", pingodoce = "698741", auchan = "1084890" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Crasto tinto (Douro)"
+procura = "crasto"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "5372684", pingodoce = "968018", auchan = "402411" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Duas Quintas tinto (Douro)"
+procura = "duas quintas"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "5334268", pingodoce = "421207", auchan = "300191" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Cabriz Colheita Selecionada tinto (Dão)"
+procura = "cabriz"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "2610397", pingodoce = "383219", auchan = "491390" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Periquita tinto (Península de Setúbal)"
+procura = "periquita"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "2050021", pingodoce = "62430", auchan = "28689" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Marquês de Marialva Baga Reserva tinto (Bairrada)"
+procura = "marques de marialva"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "2733443", pingodoce = "528359", auchan = "873447" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Cabeça de Toiro Reserva tinto (Tejo)"
+procura = "cabeca de toiro"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "6418169", pingodoce = "675282", auchan = "4215" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Porta 6 tinto (Lisboa)"
+procura = "porta 6"
+incluir = ["tinto"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "7243155", pingodoce = "848622", auchan = "3468210" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Monte Velho branco (Alentejo)"
+procura = "monte velho"
+incluir = ["branco"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "2051006", pingodoce = "27730", auchan = "22095" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Planalto Reserva branco (Douro)"
+procura = "planalto"
+incluir = ["branco"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "2050172", pingodoce = "62804", auchan = "38577" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Papa Figos branco (Douro)"
+procura = "papa figos"
+incluir = ["branco"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "6274693", pingodoce = "847457", auchan = "2485590" }
+
+[[produto]]
+cabaz = "vinhos"
+nome = "Esporão Reserva branco (Alentejo)"
+procura = "esporao reserva"
+incluir = ["branco"]
+unidade = "L"
+quantidade = 0.75
+fixo = { continente = "5320425", pingodoce = "62720", auchan = "22080" }

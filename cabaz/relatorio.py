@@ -11,6 +11,16 @@ from .lojas import NOMES as LOJAS_NOMES
 UNID_REF = {"kg": "kg", "L": "L", "un": "un"}
 
 
+def rotulo_unidade(unidade: str, quantidade: float) -> str:
+    """Unidade do custo de referência: 'kg', 'L', 'dúzia' ou 'garrafa 0,75 L'."""
+    if unidade == "un" and quantidade == 12:
+        return "dúzia"
+    if quantidade == 1:
+        return UNID_REF.get(unidade, unidade)
+    q = f"{quantidade:g}".replace(".", ",")
+    return f"garrafa {q} L" if unidade == "L" else f"{q} {unidade}"
+
+
 def _eur(v: float | None) -> str:
     return "—" if v is None else f"{v:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
 
@@ -165,9 +175,11 @@ def _gerar_cabaz(historico: list[dict], produtos: list[dict], falhas: list[str],
             f"[{n['nome']}]({'RELATORIO.md' if n['url'] == 'index.html' else 'RELATORIO-' + n['url'][:-5] + '.md'})"
             for n in outros), ""]
     L.append(f"Preços recolhidos diariamente em {', '.join(LOJAS_NOMES[l] for l in lojas)}. "
-             f"{len(ordem)} produtos; custo de referência = preço por kg/L"
-             f"{' (à unidade: dúzia)' if any(u == 'un' for u in unid.values()) else ''}. "
-             "Em cada loja escolhe-se a opção mais barata que cumpre os critérios de `cabaz.toml`.")
+             f"{len(ordem)} produtos; custo de referência = preço por "
+             f"{', '.join(sorted({rotulo_unidade(unid[p], qtd[p]) for p in ordem}))}. "
+             + ("Cada produto está fixado em cada loja (sempre a mesma garrafa/embalagem), "
+                "definido em `cabaz.toml`." if all(p.get("fixo") for p in produtos) else
+                "Em cada loja escolhe-se a opção mais barata que cumpre os critérios de `cabaz.toml`."))
     L += ["", "## Custo do cabaz", "", "| | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |", "|---|---:|---:|---:|---:|---:|"]
     linhas_tot = [("**Melhor preço** (loja mais barata em cada produto)", melhor)] + \
                  [(LOJAS_NOMES[l], por_loja[l]) for l in lojas]
@@ -198,7 +210,7 @@ def _gerar_cabaz(historico: list[dict], produtos: list[dict], falhas: list[str],
                 txt += " 🏷"
             cels.append(f"[{txt}]({v['url']})" if v.get("url") else txt)
         var = _fmt_pct(_pct(melhor_prod(hoje, p), melhor_prod(ontem, p))) if ontem else "—"
-        rot = f"{p} (/{'dúzia' if unid[p] == 'un' and qtd[p] == 12 else UNID_REF[unid[p]]})"
+        rot = f"{p} (/{rotulo_unidade(unid[p], qtd[p])})"
         L.append(f"| {rot} | " + " | ".join(cels) + f" | {var} |")
     L += ["", "**Negrito** = mais barato (todas as lojas); 🏷 = em promoção. "
           "Evolução por produto: ver a [página interativa](docs/index.html).", ""]
@@ -230,7 +242,7 @@ def _gerar_cabaz(historico: list[dict], produtos: list[dict], falhas: list[str],
         "produtos": [
             {
                 "nome": p,
-                "unidade": "dúzia" if unid[p] == "un" and qtd[p] == 12 else unid[p],
+                "unidade": rotulo_unidade(unid[p], qtd[p]),
                 "serie": [melhor_prod(d, p) for d in datas],
                 # preços reais por loja em cada data (None = sem preço nesse dia)
                 "hist": {l: [round(float(v["custo_ref"]), 4) if (v := real[d].get((p, l))) else None for d in datas]
