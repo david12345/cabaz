@@ -21,6 +21,13 @@ class TestComeca(unittest.TestCase):
         self.assertFalse(corresponde(self.o("ROTI LOMBO COM SALSA LIMÃO E BACON KG"), self.produto))
 
 
+class TestRotuloUnidade(unittest.TestCase):
+    def test_rotulos(self):
+        self.assertEqual(relatorio.rotulo_unidade("un", 12), "dúzia")
+        self.assertEqual(relatorio.rotulo_unidade("kg", 1), "kg")
+        self.assertEqual(relatorio.rotulo_unidade("L", 0.75), "garrafa 0,75 L")
+
+
 class TestGerarPorCabaz(unittest.TestCase):
     def test_um_relatorio_e_uma_pagina_por_cabaz(self):
         produtos = [
