@@ -1,8 +1,8 @@
 # Cabaz de alimentos base — 2026-12-02
 
-Outros cabazes: [Cabaz extra](RELATORIO-extra.md)
+Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md)
 
-Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; custo de referência = preço por kg/L (à unidade: dúzia). Em cada loja escolhe-se a opção mais barata que cumpre os critérios de `cabaz.toml`.
+Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; custo de referência = preço por L, dúzia, kg. Em cada loja escolhe-se a opção mais barata que cumpre os critérios de `cabaz.toml`.
 
 ## Custo do cabaz
 

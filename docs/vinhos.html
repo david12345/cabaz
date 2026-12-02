@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabaz de Alimentos</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f5f2; --surface: #fcfcfb; --border: #e3e1dc; --grid: #ebe9e4;
+  --ink: #0b0b0b; --ink-2: #52514e; --ink-3: #7a7974;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --best: #0b0b0b;
+  --up: #c6382f; --down: #0f7a3a; --promo-bg: #fff1d6; --promo-ink: #7a4b00;
+  --hl: #eef4fc;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121211; --surface: #1a1a19; --border: #2e2e2c; --grid: #262624;
+    --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --best: #f0efec;
+    --up: #f0716a; --down: #3fbf6f; --promo-bg: #3a2c10; --promo-ink: #f3c46b;
+    --hl: #1d2836;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121211; --surface: #1a1a19; --border: #2e2e2c; --grid: #262624;
+  --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --best: #f0efec;
+  --up: #f0716a; --down: #3fbf6f; --promo-bg: #3a2c10; --promo-ink: #f3c46b;
+  --hl: #1d2836;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 17px; margin: 0 0 12px; }
+.sub { color: var(--ink-2); margin: 0 0 24px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+.hero { display: grid; grid-template-columns: minmax(200px, 1.3fr) repeat(auto-fit, minmax(120px, 1fr)); gap: 20px; align-items: end; }
+.big { font-size: 40px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.lbl { color: var(--ink-2); font-size: 13px; }
+.stat .v { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--ink-3); }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--ink-2); margin-bottom: 8px; }
+.legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.legend i.dash { background: repeating-linear-gradient(90deg, var(--best) 0 4px, transparent 4px 7px) !important; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none; white-space: nowrap; z-index: 2; }
+.tip b { display: block; margin-bottom: 4px; }
+.tip .row { display: flex; justify-content: space-between; gap: 16px; }
+.tip .row span:first-child::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--c); margin-right: 6px; }
+.tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+th { font-size: 12px; color: var(--ink-2); font-weight: 600; position: sticky; top: 0; background: var(--surface); }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 170px; }
+td .u { color: var(--ink-3); font-size: 12px; }
+td a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--ink-3); }
+td.min { background: var(--hl); font-weight: 650; }
+.tag { font-size: 11px; background: var(--promo-bg); color: var(--promo-ink); border-radius: 4px; padding: 1px 5px; margin-left: 4px; }
+.spark { width: 90px; height: 24px; vertical-align: middle; }
+.note { color: var(--ink-3); font-size: 13px; margin-top: 10px; }
+.warn li { color: var(--ink-2); font-size: 14px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.toggle { font: inherit; font-size: 13px; background: none; border: 1px solid var(--border); color: var(--ink-2); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+select { font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; max-width: 100%; }
+button.prod { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; border-bottom: 1px dotted var(--ink-3); }
+button.prod:hover { color: var(--s1); }
+.tip .row span:last-child { padding-left: 8px; }
+.tip small { display: block; color: var(--ink-3); max-width: 280px; white-space: normal; margin: -2px 0 4px 14px; }
+.escolhas { margin-top: 12px; }
+.escolhas th:nth-child(2), .escolhas td:nth-child(2) { text-align: left; white-space: normal; color: var(--ink-2); min-width: 220px; }
+.nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+.nav a, .nav span { font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); text-decoration: none; color: var(--ink-2); }
+.nav a:hover { color: var(--ink); border-color: var(--ink-3); }
+.nav span { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
+@media (max-width: 560px) { .big { font-size: 32px; } .hero { grid-template-columns: 1fr 1fr; } .hero > :first-child { grid-column: 1 / -1; } }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav" id="nav" hidden></nav>
+  <h1 id="titulo"></h1>
+  <p class="sub" id="sub"></p>
+
+  <section class="card hero" id="hero"></section>
+
+  <section class="card">
+    <div class="head"><h2>Evolução do custo do cabaz</h2><button class="toggle" id="vista" type="button">Ver tabela</button></div>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="chart"><div class="tip"></div></div>
+    <div id="tabtot" hidden></div>
+    <p class="note">Soma do custo de referência de cada produto (preço por kg, L, dúzia ou garrafa, conforme indicado na tabela). O total de uma loja só é mostrado nos dias em que tem todos os produtos.</p>
+  </section>
+
+  <section class="card">
+    <h2>Preços de hoje</h2>
+    <div class="tablewrap"><table id="tab"></table></div>
+    <p class="note">Custo de referência (por kg, L, dúzia ou garrafa) da opção escolhida em cada loja. Destacado = mais barato. Passe o rato sobre um preço para ver o produto; clique no nome para ver a evolução.</p>
+  </section>
+
+  <section class="card" id="evo">
+    <div class="head"><h2>Evolução por produto</h2><select id="selprod" aria-label="Produto"></select></div>
+    <div class="legend" id="legend2"></div>
+    <div class="chart" id="chart2"><div class="tip"></div></div>
+    <div class="tablewrap escolhas"><table id="esc"></table></div>
+    <p class="note">Custo de referência (por kg, L, dúzia ou garrafa) da opção escolhida em cada loja, em cada dia. Linha tracejada = melhor preço entre as lojas. Passe o rato sobre o gráfico para ver o produto escolhido em cada loja.</p>
+  </section>
+
+  <section class="card warn" id="alertas" hidden><h2>⚠️ Alertas da verificação</h2><ul></ul>
+    <p class="note">Variações grandes são quase sempre trocas de produto ou erros de leitura — confirme no site da loja.</p></section>
+
+  <section class="card warn" id="falhas" hidden><h2>Avisos da última recolha</h2><ul></ul></section>
+</main>
+<script>
+const D = {"titulo": "Cabaz de vinhos maduros", "nav": [{"nome": "Cabaz de alimentos base", "url": "index.html", "atual": false}, {"nome": "Cabaz extra", "url": "extra.html", "atual": false}, {"nome": "Cabaz de vinhos maduros", "url": "vinhos.html", "atual": true}], "hoje": "2026-12-02", "datas": ["2026-12-02"], "lojas": [{"id": "continente", "nome": "Continente", "totais": [126.25]}, {"id": "pingodoce", "nome": "Pingo Doce", "totais": [126.14]}, {"id": "auchan", "nome": "Auchan", "totais": [129.04]}], "melhor": [120.05], "variacoes": {"ontem": null, "7 dias": null, "30 dias": null, "início": null}, "produtos": [{"nome": "Monte Velho tinto (Alentejo)", "unidade": "garrafa 0,75 L", "serie": [3.99], "hist": {"continente": [3.99], "pingodoce": [3.99], "auchan": [3.99]}, "escolhas": {"continente": [[0, "Monte Velho Alentejano Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Alentejo Monte Velho Monte Velho (0.75 L)"]], "auchan": [[0, "VINHO TINTO MONTE VELHO ALENTEJO 0.75L"]]}, "lojas": {"continente": {"custo": 3.99, "preco": 3.99, "nome": "Monte Velho Alentejano Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/monte-velho-alentejano-vinho-tinto-2051005.html", "promo": true}, "pingodoce": {"custo": 3.99, "preco": 3.99, "nome": "Vinho Tinto Alentejo Monte Velho Monte Velho (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-monte-velho-monte-velho-14765.html", "promo": true}, "auchan": {"custo": 3.99, "preco": 3.99, "nome": "VINHO TINTO MONTE VELHO ALENTEJO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-monte-velho-alentejo-0.75l/22096.html", "promo": true}}}, {"nome": "Porta da Ravessa tinto (Alentejo)", "unidade": "garrafa 0,75 L", "serie": [2.6925], "hist": {"continente": [2.6925], "pingodoce": [3.1875], "auchan": [3.1875]}, "escolhas": {"continente": [[0, "Porta da Ravessa Alentejo Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Alentejo Porta da Ravessa Porta da Ravessa (0.75 L)"]], "auchan": [[0, "VINHO TINTO PORTA DA RAVESSA ALENTEJO 0.75L"]]}, "lojas": {"continente": {"custo": 2.6925, "preco": 2.69, "nome": "Porta da Ravessa Alentejo Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/porta-da-ravessa-alentejo-vinho-tinto-5337465.html", "promo": true}, "pingodoce": {"custo": 3.1875, "preco": 3.19, "nome": "Vinho Tinto Alentejo Porta da Ravessa Porta da Ravessa (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-porta-da-ravessa-porta-da-ravessa-526044.html", "promo": false}, "auchan": {"custo": 3.1875, "preco": 3.19, "nome": "VINHO TINTO PORTA DA RAVESSA ALENTEJO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-porta-da-ravessa-alentejo-0.75l/31825.html", "promo": false}}}, {"nome": "Marquês de Borba tinto (Alentejo)", "unidade": "garrafa 0,75 L", "serie": [5.49], "hist": {"continente": [5.49], "pingodoce": [5.49], "auchan": [7.4925]}, "escolhas": {"continente": [[0, "Marquês de Borba Alentejo Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Alentejo Marquês de Borba Marquês de Borba (0.75 L)"]], "auchan": [[0, "VINHO TINTO MARQUÊS DE BORBA ALENTEJO 0.75L"]]}, "lojas": {"continente": {"custo": 5.49, "preco": 5.49, "nome": "Marquês de Borba Alentejo Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/marques-de-borba-alentejo-vinho-tinto-4290913.html", "promo": true}, "pingodoce": {"custo": 5.49, "preco": 5.49, "nome": "Vinho Tinto Alentejo Marquês de Borba Marquês de Borba (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-marques-de-borba-marques-de-borba-289391.html", "promo": true}, "auchan": {"custo": 7.4925, "preco": 7.49, "nome": "VINHO TINTO MARQUÊS DE BORBA ALENTEJO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-marques-de-borba-alentejo-0.75l/371490.html", "promo": false}}}, {"nome": "Esporão Reserva tinto (Alentejo)", "unidade": "garrafa 0,75 L", "serie": [14.9925], "hist": {"continente": [14.9925], "pingodoce": [15.99], "auchan": [15.99]}, "escolhas": {"continente": [[0, "Esporão Reserva Biológico Alentejo Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Alentejo Esporão Reserva Esporão (0.75 L)"]], "auchan": [[0, "VINHO TINTO ESPORÃO RESERVA ALENTEJO 0.75L"]]}, "lojas": {"continente": {"custo": 14.9925, "preco": 14.99, "nome": "Esporão Reserva Biológico Alentejo Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/esporao-reserva-biologico-alentejo-vinho-tinto-5409751.html", "promo": true}, "pingodoce": {"custo": 15.99, "preco": 15.99, "nome": "Vinho Tinto Alentejo Esporão Reserva Esporão (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-esporao-reserva-esporao-62434.html", "promo": true}, "auchan": {"custo": 15.99, "preco": 15.99, "nome": "VINHO TINTO ESPORÃO RESERVA ALENTEJO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-esporao-reserva-alentejo-0.75l/22083.html", "promo": false}}}, {"nome": "Papa Figos tinto (Douro)", "unidade": "garrafa 0,75 L", "serie": [6.7875], "hist": {"continente": [6.7875], "pingodoce": [6.7875], "auchan": [8.49]}, "escolhas": {"continente": [[0, "Papa Figos Douro Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Douro Papa Figos Papa Figos (0.75 L)"]], "auchan": [[0, "VINHO TINTO PAPA FIGOS DOURO 0.75L"]]}, "lojas": {"continente": {"custo": 6.7875, "preco": 6.79, "nome": "Papa Figos Douro Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/papa-figos-douro-vinho-tinto-4952282.html", "promo": true}, "pingodoce": {"custo": 6.7875, "preco": 6.79, "nome": "Vinho Tinto Douro Papa Figos Papa Figos (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-papa-figos-papa-figos-698741.html", "promo": true}, "auchan": {"custo": 8.49, "preco": 8.49, "nome": "VINHO TINTO PAPA FIGOS DOURO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-papa-figos-douro-0.75l/1084890.html", "promo": false}}}, {"nome": "Crasto tinto (Douro)", "unidade": "garrafa 0,75 L", "serie": [11.9925], "hist": {"continente": [11.9925], "pingodoce": [11.9925], "auchan": [11.9925]}, "escolhas": {"continente": [[0, "Crasto Douro Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Douro Quinta do Crasto Quinta do Crasto (0.75 L)"]], "auchan": [[0, "VINHO TINTO CRASTO DOC DOURO 0.75L"]]}, "lojas": {"continente": {"custo": 11.9925, "preco": 11.99, "nome": "Crasto Douro Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/crasto-douro-vinho-tinto-5372684.html", "promo": false}, "pingodoce": {"custo": 11.9925, "preco": 11.99, "nome": "Vinho Tinto Douro Quinta do Crasto Quinta do Crasto (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-quinta-do-crasto-quinta-do-crasto-968018.html", "promo": false}, "auchan": {"custo": 11.9925, "preco": 11.99, "nome": "VINHO TINTO CRASTO DOC DOURO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-crasto-doc-douro-0.75l/402411.html", "promo": false}}}, {"nome": "Duas Quintas tinto (Douro)", "unidade": "garrafa 0,75 L", "serie": [15.99], "hist": {"continente": [15.99], "pingodoce": [15.99], "auchan": [15.99]}, "escolhas": {"continente": [[0, "Duas Quintas Douro Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Douro Duas Quintas Duas Quintas (0.75 L)"]], "auchan": [[0, "VINHO TINTO DUAS QUINTAS DOURO 0.75L"]]}, "lojas": {"continente": {"custo": 15.99, "preco": 15.99, "nome": "Duas Quintas Douro Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/duas-quintas-douro-vinho-tinto-5334268.html", "promo": false}, "pingodoce": {"custo": 15.99, "preco": 15.99, "nome": "Vinho Tinto Douro Duas Quintas Duas Quintas (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-duas-quintas-duas-quintas-421207.html", "promo": false}, "auchan": {"custo": 15.99, "preco": 15.99, "nome": "VINHO TINTO DUAS QUINTAS DOURO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-duas-quintas-douro-0.75l/300191.html", "promo": false}}}, {"nome": "Cabriz Colheita Selecionada tinto (Dão)", "unidade": "garrafa 0,75 L", "serie": [5.6925], "hist": {"continente": [5.6925], "pingodoce": [5.6925], "auchan": [5.6925]}, "escolhas": {"continente": [[0, "Cabriz Colheita Seleccionada Dão Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Dão Cabriz Colheita Selecionada Cabriz (0.75 L)"]], "auchan": [[0, "VINHO TINTO CABRIZ DÃO 0.75L"]]}, "lojas": {"continente": {"custo": 5.6925, "preco": 5.69, "nome": "Cabriz Colheita Seleccionada Dão Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/cabriz-colheita-seleccionada-dao-vinho-tinto-2610397.html", "promo": false}, "pingodoce": {"custo": 5.6925, "preco": 5.69, "nome": "Vinho Tinto Dão Cabriz Colheita Selecionada Cabriz (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-dao-cabriz-colheita-selecionada-cabriz-383219.html", "promo": false}, "auchan": {"custo": 5.6925, "preco": 5.69, "nome": "VINHO TINTO CABRIZ DÃO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-cabriz-dao-0.75l/491390.html", "promo": false}}}, {"nome": "Periquita tinto (Península de Setúbal)", "unidade": "garrafa 0,75 L", "serie": [3.4875], "hist": {"continente": [4.9875], "pingodoce": [3.69], "auchan": [3.4875]}, "escolhas": {"continente": [[0, "Periquita Península de Setúbal Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Península de Setúbal Periquita Periquita (0.75 L)"]], "auchan": [[0, "VINHO TINTO PERIQUITA PENÍNSULA SETÚBAL 0.75L"]]}, "lojas": {"continente": {"custo": 4.9875, "preco": 4.99, "nome": "Periquita Península de Setúbal Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/periquita-peninsula-de-setubal-vinho-tinto-2050021.html", "promo": false}, "pingodoce": {"custo": 3.69, "preco": 3.69, "nome": "Vinho Tinto Península de Setúbal Periquita Periquita (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-peninsula-de-setubal-periquita-periquita-62430.html", "promo": true}, "auchan": {"custo": 3.4875, "preco": 3.49, "nome": "VINHO TINTO PERIQUITA PENÍNSULA SETÚBAL 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-periquita-peninsula-setubal-0.75l/28689.html", "promo": false}}}, {"nome": "Marquês de Marialva Baga Reserva tinto (Bairrada)", "unidade": "garrafa 0,75 L", "serie": [9.99], "hist": {"continente": [9.99], "pingodoce": [9.99], "auchan": [9.99]}, "escolhas": {"continente": [[0, "Marquês de Marialva Baga Reserva Bairrada Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto da Bairrada Marquês de Marialva Baga Marquês de Marialva (0.75 L)"]], "auchan": [[0, "VINHO TINTO MARQUÊS DE MARIALVA BAGA RESERVA 0.75L"]]}, "lojas": {"continente": {"custo": 9.99, "preco": 9.99, "nome": "Marquês de Marialva Baga Reserva Bairrada Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/marques-de-marialva-baga-reserva-bairrada-vinho-tinto-2733443.html", "promo": false}, "pingodoce": {"custo": 9.99, "preco": 9.99, "nome": "Vinho Tinto da Bairrada Marquês de Marialva Baga Marquês de Marialva (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-bairrada-marques-de-marialva-baga-marques-de-marialva-528359.html", "promo": false}, "auchan": {"custo": 9.99, "preco": 9.99, "nome": "VINHO TINTO MARQUÊS DE MARIALVA BAGA RESERVA 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-marques-de-marialva-baga-reserva-0.75l/873447.html", "promo": false}}}, {"nome": "Cabeça de Toiro Reserva tinto (Tejo)", "unidade": "garrafa 0,75 L", "serie": [5.2875], "hist": {"continente": [9.99], "pingodoce": [7.59], "auchan": [5.2875]}, "escolhas": {"continente": [[0, "Cabeça de Toiro Reserva Tejo Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Tejo Cabeça de Toiro Reserva Cabeça de Toiro (0.75 L)"]], "auchan": [[0, "VINHO TINTO CABEÇA DE TOIRO RESERVA TEJO 0.75L"]]}, "lojas": {"continente": {"custo": 9.99, "preco": 9.99, "nome": "Cabeça de Toiro Reserva Tejo Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/cabeca-de-toiro-reserva-tejo-vinho-tinto-6418169.html", "promo": false}, "pingodoce": {"custo": 7.59, "preco": 7.59, "nome": "Vinho Tinto Tejo Cabeça de Toiro Reserva Cabeça de Toiro (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-tejo-cabeca-de-toiro-reserva-cabeca-de-toiro-675282.html", "promo": false}, "auchan": {"custo": 5.2875, "preco": 5.29, "nome": "VINHO TINTO CABEÇA DE TOIRO RESERVA TEJO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-cabeca-de-toiro-reserva-tejo-0.75l/4215.html", "promo": false}}}, {"nome": "Porta 6 tinto (Lisboa)", "unidade": "garrafa 0,75 L", "serie": [3.99], "hist": {"continente": [3.99], "pingodoce": [3.99], "auchan": [3.99]}, "escolhas": {"continente": [[0, "Porta 6 Lisboa Vinho Tinto (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Tinto Lisboa Porta 6 Porta 6 (0.75 L)"]], "auchan": [[0, "VINHO TINTO PORTA 6 LISBOA 0.75L"]]}, "lojas": {"continente": {"custo": 3.99, "preco": 3.99, "nome": "Porta 6 Lisboa Vinho Tinto (garrafa 75 cl)", "url": "https://www.continente.pt/produto/porta-6-lisboa-vinho-tinto-7243155.html", "promo": true}, "pingodoce": {"custo": 3.99, "preco": 3.99, "nome": "Vinho Tinto Lisboa Porta 6 Porta 6 (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-lisboa-porta-6-porta-6-848622.html", "promo": true}, "auchan": {"custo": 3.99, "preco": 3.99, "nome": "VINHO TINTO PORTA 6 LISBOA 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-porta-6-lisboa-0.75l/3468210.html", "promo": true}}}, {"nome": "Monte Velho branco (Alentejo)", "unidade": "garrafa 0,75 L", "serie": [3.99], "hist": {"continente": [3.99], "pingodoce": [3.99], "auchan": [3.99]}, "escolhas": {"continente": [[0, "Monte Velho Alentejano Vinho Branco (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Branco Alentejo Monte Velho Monte Velho (0.75 L)"]], "auchan": [[0, "VINHO BRANCO MONTE VELHO ALENTEJO 0.75L"]]}, "lojas": {"continente": {"custo": 3.99, "preco": 3.99, "nome": "Monte Velho Alentejano Vinho Branco (garrafa 75 cl)", "url": "https://www.continente.pt/produto/monte-velho-alentejano-vinho-branco-2051006.html", "promo": true}, "pingodoce": {"custo": 3.99, "preco": 3.99, "nome": "Vinho Branco Alentejo Monte Velho Monte Velho (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-alentejo-monte-velho-monte-velho-27730.html", "promo": true}, "auchan": {"custo": 3.99, "preco": 3.99, "nome": "VINHO BRANCO MONTE VELHO ALENTEJO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-monte-velho-alentejo-0.75l/22095.html", "promo": true}}}, {"nome": "Planalto Reserva branco (Douro)", "unidade": "garrafa 0,75 L", "serie": [4.7925], "hist": {"continente": [4.7925], "pingodoce": [5.9925], "auchan": [5.9925]}, "escolhas": {"continente": [[0, "Planalto Reserva Douro Vinho Branco (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Branco Douro Planalto Reserva Planalto (0.75 L)"]], "auchan": [[0, "VINHO BRANCO PLANALTO DOURO 0.75L"]]}, "lojas": {"continente": {"custo": 4.7925, "preco": 4.79, "nome": "Planalto Reserva Douro Vinho Branco (garrafa 75 cl)", "url": "https://www.continente.pt/produto/planalto-reserva-douro-vinho-branco-2050172.html", "promo": true}, "pingodoce": {"custo": 5.9925, "preco": 5.99, "nome": "Vinho Branco Douro Planalto Reserva Planalto (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-douro-planalto-reserva-planalto-62804.html", "promo": false}, "auchan": {"custo": 5.9925, "preco": 5.99, "nome": "VINHO BRANCO PLANALTO DOURO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-planalto-douro-0.75l/38577.html", "promo": false}}}, {"nome": "Papa Figos branco (Douro)", "unidade": "garrafa 0,75 L", "serie": [6.7875], "hist": {"continente": [6.7875], "pingodoce": [6.7875], "auchan": [8.49]}, "escolhas": {"continente": [[0, "Papa Figos Douro Vinho Branco (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Branco Douro Papa Figos Papa Figos (0.75 L)"]], "auchan": [[0, "VINHO BRANCO PAPA FIGOS DOURO 0.75L"]]}, "lojas": {"continente": {"custo": 6.7875, "preco": 6.79, "nome": "Papa Figos Douro Vinho Branco (garrafa 75 cl)", "url": "https://www.continente.pt/produto/papa-figos-douro-vinho-branco-6274693.html", "promo": true}, "pingodoce": {"custo": 6.7875, "preco": 6.79, "nome": "Vinho Branco Douro Papa Figos Papa Figos (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-douro-papa-figos-papa-figos-847457.html", "promo": true}, "auchan": {"custo": 8.49, "preco": 8.49, "nome": "VINHO BRANCO PAPA FIGOS DOURO 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-papa-figos-douro-0.75l/2485590.html", "promo": false}}}, {"nome": "Esporão Reserva branco (Alentejo)", "unidade": "garrafa 0,75 L", "serie": [14.0925], "hist": {"continente": [14.0925], "pingodoce": [14.9925], "auchan": [14.9925]}, "escolhas": {"continente": [[0, "Esporão Reserva Biológico Alentejo Vinho Branco (garrafa 75 cl)"]], "pingodoce": [[0, "Vinho Branco Alentejo Esporão Reserva Esporão (0.75 L)"]], "auchan": [[0, "VINHO BRANCO ESPORÃO RESERVA 0.75L"]]}, "lojas": {"continente": {"custo": 14.0925, "preco": 14.09, "nome": "Esporão Reserva Biológico Alentejo Vinho Branco (garrafa 75 cl)", "url": "https://www.continente.pt/produto/esporao-reserva-biologico-alentejo-vinho-branco-5320425.html", "promo": true}, "pingodoce": {"custo": 14.9925, "preco": 14.99, "nome": "Vinho Branco Alentejo Esporão Reserva Esporão (0.75 L)", "url": "https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-alentejo-esporao-reserva-esporao-62720.html", "promo": true}, "auchan": {"custo": 14.9925, "preco": 14.99, "nome": "VINHO BRANCO ESPORÃO RESERVA 0.75L", "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-esporao-reserva-0.75l/22080.html", "promo": false}}}], "falhas": [], "alertas": []};
+const COR = { continente: "var(--s1)", pingodoce: "var(--s2)", auchan: "var(--s3)" };
+const eur = v => v == null ? "—" : v.toLocaleString("pt-PT", { style: "currency", currency: "EUR" });
+const dataPT = s => new Date(s + "T12:00:00").toLocaleDateString("pt-PT", { day: "numeric", month: "short", year: "numeric" });
+const pct = p => {
+  if (p == null) return '<span class="flat">—</span>';
+  if (Math.abs(p) < 0.05) return '<span class="flat">= 0,0%</span>';
+  const c = p > 0 ? "up" : "down", s = p > 0 ? "▲" : "▼";
+  return `<span class="${c}">${s} ${(p > 0 ? "+" : "") + p.toFixed(1).replace(".", ",")}%</span>`;
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+document.title = D.titulo;
+document.getElementById("titulo").textContent = D.titulo;
+if ((D.nav || []).length > 1) {
+  const nav = document.getElementById("nav"); nav.hidden = false;
+  nav.innerHTML = D.nav.map(n => n.atual ? `<span aria-current="page">${esc(n.nome)}</span>` : `<a href="${esc(n.url)}">${esc(n.nome)}</a>`).join("");
+}
+document.getElementById("sub").textContent =
+  `${D.produtos.length} produtos em ${D.lojas.map(l => l.nome).join(", ")} · atualizado a ${dataPT(D.hoje)} · ${D.datas.length} dia(s) de histórico`;
+
+// --- hero
+const hero = document.getElementById("hero");
+hero.innerHTML = `<div><div class="lbl">Cabaz ao melhor preço hoje</div><div class="big">${eur(D.melhor.at(-1))}</div></div>` +
+  Object.entries(D.variacoes).map(([k, v]) => `<div class="stat"><div class="lbl">vs ${k}</div><div class="v">${pct(v)}</div></div>`).join("");
+
+const legenda = (el, series) => el.innerHTML = series.map(s =>
+  `<span><i class="${s.dash ? "dash" : ""}" style="background:${s.cor}"></i>${esc(s.nome)}</span>`).join("");
+
+/* Gráfico de linhas com eixo único, rótulos diretos, pontos e tooltip com cruz.
+   series: [{nome, cor, vals[], dash?, extra?(i) -> texto para o tooltip}] */
+function grafico(box, series, aria, unidade = "") {
+  const W = Math.max(300, box.clientWidth), H = Math.round(Math.min(340, Math.max(220, W * 0.42)));
+  const m = { t: 12, r: W < 520 ? 12 : 96, b: 28, l: 56 };
+  const todos = series.flatMap(s => s.vals).filter(v => v != null);
+  box.querySelectorAll("svg, .vazio").forEach(e => e.remove());
+  if (!todos.length) { box.insertAdjacentHTML("afterbegin", '<p class="note vazio">Sem dados.</p>'); return; }
+  let lo = Math.min(...todos), hi = Math.max(...todos);
+  const pad = Math.max((hi - lo) * 0.15, hi * 0.03, 0.05); lo = Math.max(0, lo - pad); hi += pad;
+  const n = D.datas.length;
+  const x = i => m.l + (n === 1 ? (W - m.l - m.r) / 2 : i * (W - m.l - m.r) / (n - 1));
+  const y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  const passo = (() => { const r = (hi - lo) / 5, p = 10 ** Math.floor(Math.log10(r)); return [1, 2, 2.5, 5, 10].map(k => k * p).find(k => k >= r); })();
+  const dec = passo < 0.1 ? 2 : passo < 1 ? 1 : 0;
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">`;
+  for (let v = Math.ceil(lo / passo) * passo; v <= hi; v += passo)
+    svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>` +
+      `<text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="12" fill="var(--ink-3)">${v.toFixed(dec).replace(".", ",")} €</text>`;
+  const nx = Math.max(1, Math.ceil(n / Math.floor((W - m.l - m.r) / 90)));
+  D.datas.forEach((d, i) => { if (i % nx === 0 || i === n - 1) svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" font-size="12" fill="var(--ink-3)">${new Date(d + "T12:00").toLocaleDateString("pt-PT", { day: "numeric", month: "short" })}</text>`; });
+  const fins = [];
+  for (const s of [...series].sort((a, b) => !!b.dash - !!a.dash)) { // tracejado por baixo
+    let path = "", on = false;
+    s.vals.forEach((v, i) => { if (v == null) { on = false; return; } path += (on ? "L" : "M") + x(i).toFixed(1) + "," + y(v).toFixed(1); on = true; });
+    svg += `<path d="${path}" fill="none" stroke="${s.cor}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" ${s.dash ? 'stroke-dasharray="5 4"' : ""}/>`;
+    // pontos: em todas as datas se houver poucas ou falhas; senão só o último
+    const esparsa = s.vals.some(v => v == null);
+    const last = s.vals.findLastIndex(v => v != null);
+    s.vals.forEach((v, i) => {
+      if (v == null || (s.dash ? i !== last : !(esparsa || n <= 31 || i === last))) return;
+      svg += `<circle cx="${x(i)}" cy="${y(v)}" r="${i === last ? 4 : 3}" fill="${s.cor}" stroke="var(--surface)" stroke-width="2"/>`;
+    });
+    if (last >= 0) fins.push({ s, y: y(s.vals[last]), x: x(last) });
+  }
+  if (m.r > 50) { // rótulos diretos no fim das linhas, sem sobreposição
+    fins.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < fins.length; i++) if (fins[i].y - fins[i - 1].y < 15) fins[i].y = fins[i - 1].y + 15;
+    for (const f of fins) svg += `<text x="${f.x + 10}" y="${f.y + 4}" font-size="12" fill="var(--ink-2)">${esc(f.s.nome)}</text>`;
+  }
+  svg += `<line class="cross" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink-3)" stroke-width="1" visibility="hidden"/>`;
+  svg += `<rect class="hit" x="${m.l - 10}" y="0" width="${W - m.l - m.r + 20}" height="${H}" fill="transparent"/></svg>`;
+  box.insertAdjacentHTML("afterbegin", svg);
+  const hit = box.querySelector(".hit"), cross = box.querySelector(".cross"), tip = box.querySelector(".tip");
+  hit.addEventListener("pointermove", ev => {
+    const r = box.querySelector("svg").getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
+    const i = n === 1 ? 0 : Math.max(0, Math.min(n - 1, Math.round((px - m.l) / ((W - m.l - m.r) / (n - 1)))));
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${dataPT(D.datas[i])}</b>` + series.map(s =>
+      `<div class="row" style="--c:${s.cor}"><span>${esc(s.nome)}</span><span>${eur(s.vals[i])}${s.vals[i] != null ? unidade : ""}</span></div>` +
+      (s.extra && s.vals[i] != null ? `<small>${esc(s.extra(i))}</small>` : "")).join("");
+    tip.style.display = "block";
+    const left = x(i) * r.width / W;
+    tip.style.left = Math.max(0, Math.min(left + 12, r.width - tip.offsetWidth)) + "px";
+    tip.style.top = "8px";
+  });
+  hit.addEventListener("pointerleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); });
+}
+
+// --- evolução do cabaz
+const seriesCabaz = [
+  ...D.lojas.map(l => ({ nome: l.nome, cor: COR[l.id], vals: l.totais })),
+  { nome: "Melhor preço", cor: "var(--best)", vals: D.melhor, dash: true },
+];
+legenda(document.getElementById("legend"), seriesCabaz);
+const boxCabaz = document.getElementById("chart");
+const desenhar = () => grafico(boxCabaz, seriesCabaz, "Evolução do custo do cabaz por loja");
+desenhar();
+new ResizeObserver(desenhar).observe(boxCabaz);
+
+document.getElementById("tabtot").innerHTML = `<div class="tablewrap"><table><tr><th>Data</th>${seriesCabaz.map(s => `<th>${esc(s.nome)}</th>`).join("")}</tr>` +
+  D.datas.map((d, i) => `<tr><td>${dataPT(d)}</td>${seriesCabaz.map(s => `<td>${eur(s.vals[i])}</td>`).join("")}</tr>`).reverse().join("") + "</table></div>";
+document.getElementById("vista").addEventListener("click", e => {
+  const t = document.getElementById("tabtot"), l = document.getElementById("legend");
+  const tabela = t.hidden; t.hidden = !tabela; boxCabaz.hidden = tabela; l.hidden = tabela;
+  e.target.textContent = tabela ? "Ver gráfico" : "Ver tabela";
+  if (!tabela) desenhar();
+});
+
+// --- evolução por produto
+const sel = document.getElementById("selprod"), boxProd = document.getElementById("chart2");
+sel.innerHTML = D.produtos.map((p, i) => `<option value="${i}">${esc(p.nome)}</option>`).join("");
+const escolhaEm = (lista, i) => { let n = null; for (const [k, nome] of lista || []) { if (k <= i) n = nome; else break; } return n; };
+let atual = 0;
+function mostrarProduto(i) {
+  atual = i; sel.value = i;
+  const p = D.produtos[i];
+  const series = [
+    ...D.lojas.map(l => ({ nome: l.nome, cor: COR[l.id], vals: p.hist[l.id] || [], extra: k => escolhaEm(p.escolhas[l.id], k) })),
+    { nome: "Melhor preço", cor: "var(--best)", vals: p.serie, dash: true },
+  ];
+  legenda(document.getElementById("legend2"), series);
+  grafico(boxProd, series, `Evolução do preço de ${p.nome} por loja`, `/${p.unidade}`);
+  // tabela: produto escolhido hoje e variação desde o início/primeiro preço conhecido
+  document.getElementById("esc").innerHTML = `<tr><th>Loja</th><th>Produto escolhido (última recolha)</th><th>Agora</th><th>Mín.</th><th>Máx.</th><th>Desde o início</th></tr>` +
+    D.lojas.map(l => {
+      const v = (p.hist[l.id] || []).map((a, k) => [k, a]).filter(([, a]) => a != null);
+      if (!v.length) return `<tr><td>${esc(l.nome)}</td><td class="flat">sem preço</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>`;
+      const vals = v.map(([, a]) => a), ult = v.at(-1);
+      const nome = escolhaEm(p.escolhas[l.id], ult[0]);
+      const quando = ult[0] === D.datas.length - 1 ? "" : ` <span class="u">(${dataPT(D.datas[ult[0]])})</span>`;
+      return `<tr><td>${esc(l.nome)}</td><td>${esc(nome || "")}${quando}</td><td>${eur(ult[1])}</td><td>${eur(Math.min(...vals))}</td><td>${eur(Math.max(...vals))}</td><td>${v.length > 1 ? pct((ult[1] / vals[0] - 1) * 100) : pct(null)}</td></tr>`;
+    }).join("");
+  try { history.replaceState(null, "", "#" + encodeURIComponent(p.nome)); } catch (e) {}
+}
+sel.addEventListener("change", () => mostrarProduto(+sel.value));
+new ResizeObserver(() => mostrarProduto(atual)).observe(boxProd);
+const inicial = D.produtos.findIndex(p => "#" + encodeURIComponent(p.nome) === location.hash);
+mostrarProduto(inicial >= 0 ? inicial : 0);
+
+// --- tabela de produtos
+const spark = vals => {
+  const v = vals.map((a, i) => [i, a]).filter(p => p[1] != null);
+  if (v.length < 2) return "";
+  const lo = Math.min(...v.map(p => p[1])), hi = Math.max(...v.map(p => p[1])), n = vals.length - 1;
+  const pts = v.map(([i, a]) => `${(i / n * 86 + 2).toFixed(1)},${(hi === lo ? 12 : 21 - (a - lo) / (hi - lo) * 18).toFixed(1)}`).join(" ");
+  return `<svg class="spark" viewBox="0 0 90 24" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(--s1)" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+};
+const tab = document.getElementById("tab");
+tab.innerHTML = `<tr><th>Produto</th>${D.lojas.map(l => `<th>${esc(l.nome)}</th>`).join("")}<th>Var. dia</th><th>Tendência</th></tr>` +
+  D.produtos.map(p => {
+    const custos = D.lojas.map(l => p.lojas[l.id]?.custo).filter(v => v != null);
+    const mn = Math.min(...custos);
+    const s = p.serie, prev = s.length > 1 ? s.at(-2) : null;
+    return `<tr><td><button type="button" class="prod" data-i="${D.produtos.indexOf(p)}">${esc(p.nome)}</button> <span class="u">/${esc(p.unidade)}</span></td>` +
+      D.lojas.map(l => {
+        const o = p.lojas[l.id];
+        if (!o) return `<td class="flat">—</td>`;
+        const t = `${esc(o.nome)} — ${eur(o.preco)}`;
+        return `<td class="${custos.length > 1 && o.custo === mn ? "min" : ""}"><a href="${esc(o.url)}" title="${t}" target="_blank" rel="noopener">${eur(o.custo)}</a>${o.promo ? '<span class="tag">promo</span>' : ""}</td>`;
+      }).join("") +
+      `<td>${prev != null && s.at(-1) != null ? pct((s.at(-1) / prev - 1) * 100) : pct(null)}</td><td>${spark(s)}</td></tr>`;
+  }).join("");
+
+tab.addEventListener("click", e => {
+  const b = e.target.closest("button.prod"); if (!b) return;
+  mostrarProduto(+b.dataset.i);
+  document.getElementById("evo").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+if ((D.alertas || []).length) {
+  const a = document.getElementById("alertas"); a.hidden = false;
+  a.querySelector("ul").innerHTML = D.alertas.map(x => `<li>${esc(x)}</li>`).join("");
+}
+if (D.falhas.length) {
+  const f = document.getElementById("falhas"); f.hidden = false;
+  f.querySelector("ul").innerHTML = D.falhas.map(x => `<li>${esc(x)}</li>`).join("");
+}
+</script>
+</body>
+</html>
