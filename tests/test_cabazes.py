@@ -28,6 +28,23 @@ class TestRotuloUnidade(unittest.TestCase):
         self.assertEqual(relatorio.rotulo_unidade("L", 0.75), "garrafa 0,75 L")
 
 
+class TestSubstituicao(unittest.TestCase):
+    def test_produto_novo_usa_o_antigo_ate_ter_preco(self):
+        def l(d, prod, loja, c):
+            return {"data": d, "produto": prod, "loja": loja, "custo_ref": str(c)}
+        hist = [l("2026-12-01", "Picada", "a", 12), l("2026-12-02", "Picada", "a", 13),
+                l("2026-12-03", "Vazia", "a", 20), l("2026-12-03", "Picada", "a", 13)]
+        produtos = [{"nome": "Vazia", "substitui": "Picada"}]
+        relatorio.LOJAS_NOMES, antes = {"a": "A"}, relatorio.LOJAS_NOMES
+        try:
+            ordem, datas, lojas, custo, real = relatorio.series(hist, produtos)
+        finally:
+            relatorio.LOJAS_NOMES = antes
+        self.assertEqual([custo[d][("Vazia", "a")] for d in datas], [12.0, 13.0, 20.0])
+        self.assertNotIn(("Vazia", "a"), real["2026-12-02"])  # tabelas só mostram o produto real
+        self.assertIn(("Vazia", "a"), real["2026-12-03"])
+
+
 class TestGerarPorCabaz(unittest.TestCase):
     def test_um_relatorio_e_uma_pagina_por_cabaz(self):
         produtos = [

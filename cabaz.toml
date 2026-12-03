@@ -107,10 +107,11 @@ excluir = ["fumado", "assado", "fatiado", "cozido", "panado", "preto", "iberico"
 unidade = "kg"
 
 [[produto]]
-nome = "Carne de vaca picada"
-procura = "carne picada novilho"
-incluir = ["picad"]
-excluir = ["porco", "frango", "peru", "mista", "hamburguer", "vegetal", "soja", "bio", "almondega"]
+nome = "Bife da vazia de bovino"
+substitui = "Carne de vaca picada"   # trocado em 2026-12-03; antes disso os totais usam a carne picada
+procura = "bife da vazia"
+incluir = ["bife", "vazia"]
+excluir = ["congelad", "angus", "maturad", "halal", "wagyu", "kobe", "vitela", "picanha"]
 unidade = "kg"
 
 [[produto]]
