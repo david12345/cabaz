@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-02
+# Cabaz extra — 2026-12-03
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 136,44 € | = 0,0% | ▼ -0,2% | — | ▲ +0,1% |
+| **Melhor preço** (loja mais barata em cada produto) | 136,14 € | ▼ -0,2% | ▼ -1,8% | — | ▼ -0,1% |
 | Continente | 156,87 € | = 0,0% | ▼ -0,7% | — | ▼ -0,3% |
-| Pingo Doce | 195,58 € | ▼ -0,1% | ▲ +12,8% | — | ▼ -3,2% |
-| Auchan | 146,62 € | = 0,0% | ▲ +2,4% | — | ▲ +2,4% |
+| Pingo Doce | 195,58 € | = 0,0% | ▲ +12,0% | — | ▼ -3,2% |
+| Auchan | 146,31 € | ▼ -0,2% | ▼ -0,2% | — | ▲ +2,2% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -27,7 +27,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 | Salmão fumado (/kg) | [**29,95 €**](https://www.continente.pt/produto/salmao-fumado-da-noruega-continente-8168167.html) | [32,45 €](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/charcutaria/salmao-fumado-e-especialidades%E2%80%8B/salmao-fumado-fatiado-noruega-pingo-doce-955784.html) | [**29,95 €**](https://www.auchan.pt/pt/produtos-frescos/peixaria/salmao-fumado-ovas-e-preparados/salmao-polegar-fumado-200-gr/2976766.html) | = 0,0% |
 | Becel sabor a manteiga (/kg) | [8,64 € 🏷](https://www.continente.pt/produto/creme-vegetal-para-barrar-sabor-a-manteiga-becel-7855605.html) | [**6,64 €** 🏷](https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/creme-vegetal-para-barrar-sabor-a-manteiga-becel-855383.html) | [8,64 €](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/manteiga-cremes-e-margarina/cremes-para-barrar/creme-vegetal-becel-pbarrar-sabor-a-manteiga-450g/3671053.html) | = 0,0% |
 | Courgete (/kg) | [1,99 €](https://www.continente.pt/produto/curgete-verde-continente-2076759.html) | [1,89 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/curgete-nossa-fruta-e-legumes-42855.html) | [**1,69 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/curgete-kg-produto-local/68695.html) | = 0,0% |
-| Abóbora (/kg) | [1,59 € 🏷](https://www.continente.pt/produto/abobora-butternut-sem-residuos-de-pesticidas-continente-7809223.html) | [1,69 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/abobora-manteiga-nossa-fruta-e-legumes-962770.html) | [**0,99 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/abobora-inteira-kg/401245.html) | = 0,0% |
+| Abóbora (/kg) | [1,59 € 🏷](https://www.continente.pt/produto/abobora-butternut-sem-residuos-de-pesticidas-continente-7809223.html) | [1,69 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/abobora-manteiga-nossa-fruta-e-legumes-962770.html) | [**0,69 €** 🏷](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/abobora-inteira-kg/401245.html) | ▼ -30,3% |
 | Alho francês (/kg) | [2,69 €](https://www.continente.pt/produto/alho-frances-continente-2076696.html) | [2,84 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/alho-frances-inteiro-embalado-pingo-doce-913025.html) | [**2,49 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/alho-frances-kg-produto-local/158944.html) | = 0,0% |
 | Brócolos (/kg) | [**1,99 €**](https://www.continente.pt/produto/couve-brocolo-continente-2076764.html) | [**1,99 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/brocolos-nossa-fruta-e-legumes-495691.html) | [2,99 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/brocolos-kg/20649.html) | = 0,0% |
 | Couve-flor (/kg) | [**1,99 €** 🏷](https://www.continente.pt/produto/couve-flor-continente-2076768.html) | [2,49 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/couve-flor-nossa-fruta-e-legumes-495689.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/couve-flor-auchan-kg/4009931.html) | = 0,0% |
@@ -36,7 +36,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 | Coentros frescos (/kg) | [16,90 €](https://www.continente.pt/produto/coentros-frescos-continente-9024815.html) | [19,80 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/coentros-embalados-pingo-doce-953132.html) | [**13,86 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/ervas-aromaticas/coentros-frescos-kg-produto-local/76062.html) | = 0,0% |
 | Framboesas (/kg) | [17,45 €](https://www.continente.pt/produto/framboesa-continente-7622290.html) | [17,16 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/framboesas-embaladas-os-nossos-frescos-945079.html) | [**9,30 €**](https://www.auchan.pt/pt/congelados/legumes-e-fruta/fruta/framboesas-agroaguiar-300g/3656592.html) | = 0,0% |
 | Ervilhas congeladas (/kg) | [1,59 €](https://www.continente.pt/produto/ervilhas-continente-6881807.html) | [1,49 €](https://www.pingodoce.pt/home/produtos/congelados/frutas-e-vegetais/vegetais-congelados/ervilhas-congeladas-pingo-doce-989315.html) | [**1,39 €**](https://www.auchan.pt/pt/congelados/legumes-e-fruta/legumes/ervilhas-auchan-ultracongeladas-1kg/3962191.html) | = 0,0% |
-| Nozes (miolo) (/kg) | [**9,95 €**](https://www.continente.pt/produto/miolo-de-noz-pedacos-zero-desperdicio-continente-7854271.html) | [40,93 €](https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/miolo-de-noz-seeberger-882118.html) | [10,99 €](https://www.auchan.pt/pt/produtos-frescos/fruta/frutos-secos-e-sementes/miolo-de-noz-frusel-1-kg/3909165.html) | = 0,0% |
+| Nozes (miolo) (/kg) | [**9,95 €**](https://www.continente.pt/produto/miolo-de-noz-pedacos-zero-desperdicio-continente-7854271.html) | [40,93 €](https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/miolo-de-noz-seeberger-882118.html) | [10,98 €](https://www.auchan.pt/pt/produtos-frescos/fruta/frutos-secos-e-sementes/miolo-de-noz-auchan-500-g/3891852.html) | = 0,0% |
 
 **Negrito** = mais barato (todas as lojas); 🏷 = em promoção. Evolução por produto: ver a [página interativa](docs/index.html).
 
@@ -44,13 +44,24 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Alho francês — _Alho Francês Inteiro Embalado Pingo Doce (0.7 Kg)_ | Pingo Doce | 3,13 € | 2,84 € | ▼ -9,3% |
+| Abóbora — _ABÓBORA INTEIRA KG_ | Auchan | 0,99 € | 0,69 € | ▼ -30,3% |
+| Nozes (miolo) — _MIOLO DE NOZ AUCHAN 500 G_ | Auchan | 10,99 € | 10,98 € | ▼ -0,1% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-02** (cobertura 54/54 = 100%), comparada com **2026-12-01**.
+Verificação da recolha de **2026-12-03** (cobertura 54/54 = 100%), comparada com **2026-12-02**.
 
-✅ Sem problemas.
+### ⚠️ Variações suspeitas (mais de 30%)
+
+| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
+|---|---|---:|---:|---:|---|
+| Abóbora | Auchan | 0,99 €/kg | 0,69 €/kg | -30% | ABÓBORA INTEIRA KG ([ver](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/abobora-inteira-kg/401245.html)) |
+
+Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+
+### 🔄 Trocas de produto (sem variação suspeita)
+
+- **Nozes (miolo)** @ Auchan: MIOLO DE NOZ FRUSEL 1 KG → MIOLO DE NOZ AUCHAN 500 G (10,99 € → 10,98 €/kg, -0%)
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 12 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 13 dia(s) registado(s).
