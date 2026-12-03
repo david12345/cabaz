@@ -42,8 +42,12 @@ def _fmt_pct(p: float | None) -> str:
 
 def series(historico: list[dict], produtos: list[dict]):
     """Custos por (produto, loja) ao longo das datas, com o último valor conhecido
-    propagado para dias em que a recolha falhou."""
+    propagado para dias em que a recolha falhou.
+
+    Produto com `substitui`: até ter o primeiro preço numa loja, os custos (e por isso
+    os totais) usam o produto antigo, para as séries do cabaz não ficarem vazias para trás."""
     ordem = [p["nome"] for p in produtos]
+    antigo = {p["nome"]: p["substitui"] for p in produtos if p.get("substitui")}
     datas = sorted({l["data"] for l in historico})
     lojas = [l for l in LOJAS_NOMES if any(h["loja"] == l for h in historico)]
     bruto: dict[tuple, dict] = {}
@@ -52,6 +56,7 @@ def series(historico: list[dict], produtos: list[dict]):
     custo: dict[str, dict[tuple, float]] = {}
     real: dict[str, dict[tuple, dict]] = {}
     ultimo: dict[tuple, float] = {}
+    visto: set[tuple] = set()
     for d in datas:
         custo[d], real[d] = {}, {}
         for prod in ordem:
@@ -60,6 +65,10 @@ def series(historico: list[dict], produtos: list[dict]):
                 if linha:
                     ultimo[(prod, loja)] = float(linha["custo_ref"])
                     real[d][(prod, loja)] = linha
+                    visto.add((prod, loja))
+                elif prod in antigo and (prod, loja) not in visto:
+                    if velha := bruto.get((d, antigo[prod], loja)):
+                        ultimo[(prod, loja)] = float(velha["custo_ref"])
                 if (prod, loja) in ultimo:
                     custo[d][(prod, loja)] = ultimo[(prod, loja)]
     return ordem, datas, lojas, custo, real
@@ -121,7 +130,8 @@ def gerar(historico: list[dict], produtos: list[dict], falhas: list[str] | None 
         if not prods:
             continue
         nomes = {p["nome"] for p in prods}
-        hist = [l for l in historico if l["produto"] in nomes]
+        substituidos = {p["substitui"] for p in prods if p.get("substitui")}
+        hist = [l for l in historico if l["produto"] in nomes | substituidos]
         # avisos do próprio cabaz ("Produto @ loja: ...") e os gerais da loja ("loja: bloqueou ...")
         av = [f for f in falhas if f.split(" @ ")[0] in nomes or " @ " not in f]
         nav = [{"nome": t, "url": dest[c][1], "atual": c == cid} for c, t in cabazes.items()
@@ -152,13 +162,24 @@ def _gerar_cabaz(historico: list[dict], produtos: list[dict], falhas: list[str],
     qtd = {p["nome"]: p["quantidade"] for p in produtos}
 
     # variações por produto (melhor preço entre lojas)
+    # produtos que substituem outro: a sua série própria só começa no 1.º dia com preço
+    desde = {p["nome"]: min((d for d in datas if any((p["nome"], l) in real[d] for l in lojas)), default=None)
+             for p in produtos if p.get("substitui")}
+
+    def antes_de_existir(p, d):
+        return p in desde and (desde[p] is None or d < desde[p])
+
     def melhor_prod(d, p):
+        if d is None or antes_de_existir(p, d):
+            return None
         vals = [custo[d][(p, l)] for l in lojas if (p, l) in custo[d]]
         return min(vals) if vals else None
 
     movimentos = []
     if ontem:
         for p in ordem:
+            if antes_de_existir(p, ontem):
+                continue
             for loja in lojas:
                 a, b = custo[ontem].get((p, loja)), real[hoje].get((p, loja))
                 if a and b:
@@ -188,7 +209,14 @@ def _gerar_cabaz(historico: list[dict], produtos: list[dict], falhas: list[str],
         cel = [_fmt_pct(_pct(atual, _valor_em(datas[:-1], vals[:-1], r))) if r else "—" for r in ref.values()]
         L.append(f"| {nome} | {_eur(atual)} | " + " | ".join(cel) + " |")
     L += ["", "> Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia "
-          "(falhas pontuais usam o último preço conhecido).", ""]
+          "(falhas pontuais usam o último preço conhecido)."]
+    for p in produtos:
+        if p.get("substitui"):
+            inicio = desde.get(p["nome"])
+            if inicio:
+                L.append(f"> **Alteração ao cabaz:** desde {inicio}, *{p['nome']}* substitui "
+                         f"*{p['substitui']}*; antes dessa data os totais usam *{p['substitui']}*.")
+    L.append("")
 
     L += ["## Preços de hoje", "", "| Produto | " + " | ".join(LOJAS_NOMES[l] for l in lojas) + " | Var. dia (melhor) |",
           "|---|" + "---:|" * len(lojas) + "---:|"]

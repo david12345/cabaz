@@ -24,6 +24,12 @@ São analisados em separado, cada um com totais, página e relatório próprios:
 Para criar outro cabaz: acrescente-o em `[cabazes]` no `cabaz.toml` (ex.: `limpeza = "Cabaz de limpeza"`)
 e indique `cabaz = "limpeza"` nos respetivos `[[produto]]`. A página fica em `docs/limpeza.html`.
 
+Alterações ao cabaz base:
+- **03/12/2026:** *Carne de vaca picada* substituída por *Bife da vazia de bovino*. Para as séries
+  não ficarem vazias para trás, o produto novo indica `substitui = "Carne de vaca picada"`: até ter
+  preço, os totais usam o produto antigo. O relatório assinala a troca; a coluna "Var. dia" e o
+  gráfico do produto só começam no dia da troca.
+
 Notas sobre o cabaz extra:
 - **Álcool etílico:** nenhuma loja vende a 98%; segue-se o de 96%.
 - **Becel:** é um creme vegetal para barrar; segue-se a versão "sabor a manteiga".
