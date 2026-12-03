@@ -8,12 +8,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 116,48 € | = 0,0% | ▲ +0,7% | — | ▲ +1,8% |
-| Continente | 118,45 € | ▲ +0,2% | ▼ -1,4% | — | ▼ -1,8% |
-| Pingo Doce | 140,19 € | = 0,0% | ▲ +8,8% | — | ▲ +0,4% |
-| Auchan | 122,24 € | ▼ -0,4% | ▼ -0,4% | — | ▲ +1,0% |
+| **Melhor preço** (loja mais barata em cada produto) | 120,81 € | ▲ +3,7% | ▲ +4,4% | — | ▲ +5,6% |
+| Continente | 126,78 € | ▲ +7,3% | ▲ +5,5% | — | ▲ +5,2% |
+| Pingo Doce | 138,73 € | ▼ -1,0% | ▲ +7,7% | — | ▼ -0,7% |
+| Auchan | 130,54 € | ▲ +6,3% | ▲ +6,3% | — | ▲ +7,9% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
+> **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
 
 ## Preços de hoje
 
@@ -30,7 +31,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Manteiga com sal (/kg) | [**7,96 €** 🏷](https://www.continente.pt/produto/manteiga-com-sal-primor-2211086.html) | [**7,96 €**](https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/manteiga-com-sal-pingo-doce-893201.html) | [**7,96 €** 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/manteiga-cremes-e-margarina/manteiga/manteiga-gresso-com-sal-250g/358612.html) | = 0,0% |
 | Frango inteiro (/kg) | [**2,49 €**](https://www.continente.pt/produto/frango-inteiro-com-miudos-continente-8780471.html) | [**2,49 €**](https://www.pingodoce.pt/home/produtos/talho/aves/frango/frango-inteiro-com-miudos-nosso-talho-378378.html) | [**2,49 €**](https://www.auchan.pt/pt/produtos-frescos/talho/frango-e-galinha/frango-inteiro-com-miudos-em-saco-auchan-kg/2696374.html) | = 0,0% |
 | Carne de porco (lombo) (/kg) | [**4,49 €** 🏷](https://www.continente.pt/produto/lombo-de-porco-sem-osso-para-assar-continente-2525325.html) | [4,99 €](https://www.pingodoce.pt/home/produtos/talho/porco/lombo-de-porco-embalado-nosso-talho-980664.html) | [4,99 €](https://www.auchan.pt/pt/produtos-frescos/talho/porco/porco-nacional-lombo--s-osso-kg/25666.html) | = 0,0% |
-| Carne de vaca picada (/kg) | [**11,66 €**](https://www.continente.pt/produto/preparado-de-carne-picada-de-bovino-continente-7430620.html) | [17,45 €](https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/angus/carne-picada-novilho-angus-pingo-doce-1001696.html) | [11,69 €](https://www.auchan.pt/pt/produtos-frescos/talho/hamburgueres-e-carne-picada/preparado-de-carne-picada-de-bovino-1kg/3667063.html) | = 0,0% |
+| Bife da vazia de bovino (/kg) | [19,99 €](https://www.continente.pt/produto/bife-da-vazia-de-novilho-continente-7411347.html) | [**15,99 €** 🏷](https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/novilho-e-bovino/bife-da-vazia-europa-nosso-talho-665775.html) | [19,99 €](https://www.auchan.pt/pt/produtos-frescos/talho/vitela-e-novilho/bife-da-vazia-de-bovino-auchan-kg/3982532.html) | — |
 | Pescada congelada (/kg) | [**5,99 €** 🏷](https://www.continente.pt/produto/pescada-media-do-cabo-msc-congelada-7307648.html) | [**5,99 €**](https://www.pingodoce.pt/home/produtos/peixaria/peixe/pescada/pescada-do-pacifico-a-granel-congelada-nossa-peixaria-976776.html) | [**5,99 €**](https://www.auchan.pt/pt/congelados/peixe/peixe-inteiro/pescada-congelada-argentina600900-kg/153443.html) | = 0,0% |
 | Bacalhau (/kg) | [**21,99 €**](https://www.continente.pt/produto/bacalhau-graudo-1-noruega-seco-2202534.html) | [**21,99 €**](https://www.pingodoce.pt/home/produtos/peixaria/bacalhau/bacalhau-salgado-seco/bacalhau-graudo-1%C2%AA-nossa-peixaria-350213.html) | [**21,99 €**](https://www.auchan.pt/pt/produtos-frescos/peixaria/bacalhau/bacalhau-graudo-noruega-kg/100949.html) | = 0,0% |
 | Atum em óleo (/kg) | [**9,98 €**](https://www.continente.pt/produto/atum-posta-em-oleo-vegetal-continente-8061421.html) | [25,38 €](https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-em-oleo-vegetal-ramirez-914809.html) | [12,36 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-bingo-em-oleo-vegetal-110%2872%29g/3451648.html) | = 0,0% |
@@ -55,7 +56,6 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 |---|---|---:|---:|---:|
 | Tomate — _TOMATE KG_ | Auchan | 2,15 € | 2,49 € | ▲ +15,8% |
 | Maçã — _MAÇÃ GALA ALCOBAÇA IGP AUCHAN 1 KG_ | Auchan | 1,99 € | 1,69 € | ▼ -15,1% |
-| Carne de vaca picada — _PREPARADO DE CARNE PICADA DE BOVINO 1KG_ | Auchan | 12,21 € | 11,69 € | ▼ -4,3% |
 | Cebola — _CEBOLA KG_ | Auchan | 1,24 € | 1,19 € | ▼ -4,0% |
 | Fiambre — _Fiambre da Pá Fatiado Pack Familiar Continente (2 un x 200 gr (400 gr))_ | Continente | 7,48 € | 7,73 € | ▲ +3,3% |
 
