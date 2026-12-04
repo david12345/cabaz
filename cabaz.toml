@@ -28,6 +28,7 @@ variacao_suspeita = 0.30
 base = "Cabaz de alimentos base"
 extra = "Cabaz extra"
 vinhos = "Cabaz de vinhos maduros"
+cervejas = "Cabaz de cervejas"
 
 [[produto]]
 nome = "Leite UHT meio-gordo"
@@ -524,3 +525,102 @@ incluir = ["branco"]
 unidade = "L"
 quantidade = 0.75
 fixo = { continente = "5320425", pingodoce = "62720", auchan = "22080" }
+
+
+# ---------------------------------------------------------------------------
+# Cabaz de cervejas
+# Cada cerveja está fixada pelo código do produto num formato que as três lojas
+# vendem (indicado no nome). Como os formatos diferem entre cervejas, o custo de
+# referência é o preço por litro.
+# ---------------------------------------------------------------------------
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Super Bock (mini 30×25 cl)"
+procura = "super bock"
+unidade = "L"
+fixo = { continente = "6148284", pingodoce = "843702", auchan = "2471208" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Sagres (mini 30×25 cl)"
+procura = "sagres"
+unidade = "L"
+fixo = { continente = "5320624", pingodoce = "754412", auchan = "2112285" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Super Bock Stout (6×33 cl)"
+procura = "super bock stout"
+unidade = "L"
+fixo = { continente = "3036104", pingodoce = "404625", auchan = "531162" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Sagres Preta (mini 10×25 cl)"
+procura = "sagres preta"
+unidade = "L"
+fixo = { continente = "7595890", pingodoce = "942995", auchan = "3459441" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Super Bock Abadia (6×33 cl)"
+procura = "super bock abadia"
+unidade = "L"
+fixo = { continente = "3036389", pingodoce = "505750", auchan = "692800" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Sagres Bohemia Original (6×33 cl)"
+procura = "bohemia"
+unidade = "L"
+fixo = { continente = "5794563", pingodoce = "820986", auchan = "2229226" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Heineken (12×25 cl)"
+procura = "heineken"
+unidade = "L"
+fixo = { continente = "6936782", pingodoce = "923421", auchan = "3039945" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Estrella Damm (6×25 cl)"
+procura = "estrella damm"
+unidade = "L"
+fixo = { continente = "4974693", pingodoce = "893381", auchan = "1125278" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Carlsberg (6×25 cl)"
+procura = "carlsberg"
+unidade = "L"
+fixo = { continente = "3035889", pingodoce = "57889", auchan = "321818" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Corona (6×35,5 cl)"
+procura = "corona"
+unidade = "L"
+fixo = { continente = "4538071", pingodoce = "279002", auchan = "43594" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Leffe Blonde (garrafa 33 cl)"
+procura = "leffe"
+unidade = "L"
+fixo = { continente = "2719599", pingodoce = "155531", auchan = "138096" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Super Bock 0,0% sem álcool (6×33 cl)"
+procura = "super bock sem alcool"
+unidade = "L"
+fixo = { continente = "6930015", pingodoce = "891762", auchan = "3035823" }
+
+[[produto]]
+cabaz = "cervejas"
+nome = "Heineken 0.0 sem álcool (6×25 cl)"
+procura = "heineken"
+unidade = "L"
+fixo = { continente = "6841782", pingodoce = "880533", auchan = "2972435" }
