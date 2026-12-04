@@ -1,6 +1,6 @@
 # Cabaz de vinhos maduros — 2026-12-04
 
-Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md)
+Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
 Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; custo de referência = preço por garrafa 0,75 L. Cada produto está fixado em cada loja (sempre a mesma garrafa/embalagem), definido em `cabaz.toml`.
 
