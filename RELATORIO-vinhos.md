@@ -1,4 +1,4 @@
-# Cabaz de vinhos maduros — 2026-12-04
+# Cabaz de vinhos maduros — 2026-12-05
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -44,9 +44,9 @@ Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-04** (cobertura 48/48 = 100%), comparada com **2026-12-03**.
+Verificação da recolha de **2026-12-05** (cobertura 48/48 = 100%), comparada com **2026-12-04**.
 
 ✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 3 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 4 dia(s) registado(s).

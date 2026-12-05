@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-04
+# Cabaz extra — 2026-12-05
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -31,7 +31,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 | Alho francês (/kg) | [2,69 €](https://www.continente.pt/produto/alho-frances-continente-2076696.html) | [2,84 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/alho-frances-inteiro-embalado-pingo-doce-913025.html) | [**2,49 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/alho-frances-kg-produto-local/158944.html) | = 0,0% |
 | Brócolos (/kg) | [**1,99 €**](https://www.continente.pt/produto/couve-brocolo-continente-2076764.html) | [**1,99 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/brocolos-nossa-fruta-e-legumes-495691.html) | [2,99 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/brocolos-kg/20649.html) | = 0,0% |
 | Couve-flor (/kg) | [**1,99 €** 🏷](https://www.continente.pt/produto/couve-flor-continente-2076768.html) | [2,49 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/couve-flor-nossa-fruta-e-legumes-495689.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/couve-flor-auchan-kg/4009931.html) | = 0,0% |
-| Nabos (/kg) | [**2,19 €**](https://www.continente.pt/produto/nabo-sem-rama-continente-2076812.html) | [**2,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/nabos-sem-rama-nossa-fruta-e-legumes-46421.html) | [**2,19 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/nabo-sem-rama-kg-produto-local/28529.html) | = 0,0% |
+| Nabos (/kg) | [**2,19 €**](https://www.continente.pt/produto/nabo-sem-rama-continente-2076812.html) | [**2,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/nabos-sem-rama-nossa-fruta-e-legumes-46421.html) | [**2,19 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/nabo-sem-rama-kg/27205.html) | = 0,0% |
 | Salsa fresca (/kg) | [19,80 €](https://www.continente.pt/produto/salsa-fresca-continente-6690952.html) | [19,80 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/salsa-fresca-pingo-doce-953129.html) | [**13,86 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/ervas-aromaticas/salsa-fresca-kg-produto-local/28536.html) | = 0,0% |
 | Coentros frescos (/kg) | [16,90 €](https://www.continente.pt/produto/coentros-frescos-continente-9024815.html) | [19,80 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/coentros-embalados-pingo-doce-953132.html) | [**13,86 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/ervas-aromaticas/coentros-frescos-kg-produto-local/76062.html) | = 0,0% |
 | Framboesas (/kg) | [17,45 €](https://www.continente.pt/produto/framboesa-continente-7622290.html) | [17,16 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/framboesas-embaladas-os-nossos-frescos-945079.html) | [**9,30 €**](https://www.auchan.pt/pt/congelados/legumes-e-fruta/fruta/framboesas-agroaguiar-300g/3656592.html) | = 0,0% |
@@ -46,9 +46,11 @@ Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-04** (cobertura 54/54 = 100%), comparada com **2026-12-03**.
+Verificação da recolha de **2026-12-05** (cobertura 54/54 = 100%), comparada com **2026-12-04**.
 
-✅ Sem problemas.
+### 🔄 Trocas de produto (sem variação suspeita)
+
+- **Nabos** @ Auchan: NABO SEM RAMA KG PRODUTO LOCAL → NABO SEM RAMA KG (2,19 € → 2,19 €/kg, +0%)
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 14 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 15 dia(s) registado(s).
