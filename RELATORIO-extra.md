@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-05
+# Cabaz extra — 2026-12-06
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -46,11 +46,9 @@ Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-05** (cobertura 54/54 = 100%), comparada com **2026-12-04**.
+Verificação da recolha de **2026-12-06** (cobertura 54/54 = 100%), comparada com **2026-12-05**.
 
-### 🔄 Trocas de produto (sem variação suspeita)
-
-- **Nabos** @ Auchan: NABO SEM RAMA KG PRODUTO LOCAL → NABO SEM RAMA KG (2,19 € → 2,19 €/kg, +0%)
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 15 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 16 dia(s) registado(s).
