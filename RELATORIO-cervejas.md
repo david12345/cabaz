@@ -1,4 +1,4 @@
-# Cabaz de cervejas — 2026-12-06
+# Cabaz de cervejas — 2026-12-07
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md)
 
@@ -9,7 +9,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
 | **Melhor preço** (loja mais barata em cada produto) | 37,72 € | = 0,0% | — | — | = 0,0% |
-| Continente | 37,78 € | ▼ -4,4% | — | — | ▲ +0,2% |
+| Continente | 37,78 € | = 0,0% | — | — | ▲ +0,2% |
 | Pingo Doce | 40,31 € | = 0,0% | — | — | = 0,0% |
 | Auchan | 39,60 € | = 0,0% | — | — | = 0,0% |
 
@@ -37,21 +37,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Super Bock (mini 30×25 cl) — _Cerveja com Álcool Super Bock Mini (emb. 30 x 25 cl)_ | Continente | 3,73 € | 2,00 € | ▼ -46,4% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-06** (cobertura 39/39 = 100%), comparada com **2026-12-05**.
+Verificação da recolha de **2026-12-07** (cobertura 39/39 = 100%), comparada com **2026-12-06**.
 
-### ⚠️ Variações suspeitas (mais de 30%)
-
-| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
-|---|---|---:|---:|---:|---|
-| Super Bock (mini 30×25 cl) | Continente | 3,73 €/L | 2,00 €/L | -46% | Cerveja com Álcool Super Bock Mini (emb. 30 x 25 cl) ([ver](https://www.continente.pt/produto/cerveja-com-alcool-super-bock-mini-6148284.html)) |
-
-Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/cervejas.html`](docs/cervejas.html) · 3 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/cervejas.html`](docs/cervejas.html) · 4 dia(s) registado(s).

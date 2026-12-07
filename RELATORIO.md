@@ -1,4 +1,4 @@
-# Cabaz de alimentos base — 2026-12-06
+# Cabaz de alimentos base — 2026-12-07
 
 Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 118,49 € | ▼ -0,1% | ▲ +3,8% | — | ▲ +3,6% |
+| **Melhor preço** (loja mais barata em cada produto) | 118,49 € | = 0,0% | ▲ +3,8% | — | ▲ +3,6% |
 | Continente | 124,76 € | = 0,0% | ▲ +4,2% | — | ▲ +3,5% |
 | Pingo Doce | 137,61 € | = 0,0% | ▲ +8,6% | — | ▼ -1,5% |
-| Auchan | 130,54 € | ▼ -0,2% | ▲ +6,3% | — | ▲ +7,9% |
+| Auchan | 130,54 € | = 0,0% | ▲ +6,3% | — | ▲ +7,9% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 > **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
@@ -37,7 +37,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Atum em óleo (/kg) | [**9,98 €**](https://www.continente.pt/produto/atum-posta-em-oleo-vegetal-continente-8061421.html) | [25,38 €](https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-em-oleo-vegetal-ramirez-914809.html) | [12,36 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-bingo-em-oleo-vegetal-110%2872%29g/3451648.html) | = 0,0% |
 | Batata (/kg) | [1,12 €](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [**1,00 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-para-cozer-e-assar-embalada-os-nossos-frescos-454634.html) | [1,12 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html) | = 0,0% |
 | Cebola (/kg) | [**0,80 €** 🏷](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,19 € 🏷](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-kg/21946.html) | = 0,0% |
-| Cenoura (/kg) | [0,95 € 🏷](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [1,00 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [**0,89 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-1-kg/3374262.html) | ▼ -6,3% |
+| Cenoura (/kg) | [0,95 € 🏷](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [1,00 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [**0,89 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-1-kg/3374262.html) | = 0,0% |
 | Tomate (/kg) | [1,69 €](https://www.continente.pt/produto/tomate-zero-desperdicio-continente-7706614.html) | [**1,59 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-com-rama-57%2F67-nossa-fruta-e-legumes-373083.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html) | = 0,0% |
 | Banana (/kg) | [1,19 €](https://www.continente.pt/produto/banana-continente-2597619.html) | [**0,99 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/banana-importada-nossa-fruta-e-legumes-43218.html) | [1,19 €](https://www.auchan.pt/pt/produtos-frescos/fruta/banana-e-frutos-tropicais/banana-del-monte-kg/234229.html) | = 0,0% |
 | Maçã (/kg) | [1,89 €](https://www.continente.pt/produto/maca-gala-sem-residuos-de-pesticidas-continente-7683300.html) | [**1,66 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/maca-gala-embalada-nossa-fruta-e-legumes-952933.html) | [1,69 €](https://www.auchan.pt/pt/produtos-frescos/fruta/macas-peras-e-uvas/maca-gala-alcobaca-igp-auchan-1-kg/3355854.html) | = 0,0% |
@@ -52,17 +52,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Cenoura — _CENOURA AUCHAN CULTIVAMOS O BOM 1 KG_ | Auchan | 1,09 € | 0,89 € | ▼ -18,3% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-06** (cobertura 81/81 = 100%), comparada com **2026-12-05**.
+Verificação da recolha de **2026-12-07** (cobertura 81/81 = 100%), comparada com **2026-12-06**.
 
-### 🔄 Trocas de produto (sem variação suspeita)
-
-- **Cenoura** @ Auchan: CENOURA AUCHAN CULTIVAMOS O BOM KG → CENOURA AUCHAN CULTIVAMOS O BOM 1 KG (1,09 € → 0,89 €/kg, -18%)
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 21 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 22 dia(s) registado(s).

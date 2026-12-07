@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-06
+# Cabaz extra — 2026-12-07
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -9,7 +9,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
 | **Melhor preço** (loja mais barata em cada produto) | 136,14 € | = 0,0% | ▲ +0,4% | — | ▼ -0,1% |
-| Continente | 156,87 € | = 0,0% | ▲ +1,2% | — | ▼ -0,3% |
+| Continente | 157,87 € | ▲ +0,6% | ▲ +1,9% | — | ▲ +0,3% |
 | Pingo Doce | 195,58 € | = 0,0% | ▲ +12,0% | — | ▼ -3,2% |
 | Auchan | 146,31 € | = 0,0% | ▼ -0,2% | — | ▲ +2,2% |
 
@@ -29,7 +29,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 | Courgete (/kg) | [1,99 €](https://www.continente.pt/produto/curgete-verde-continente-2076759.html) | [1,89 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/curgete-nossa-fruta-e-legumes-42855.html) | [**1,69 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/curgete-kg-produto-local/68695.html) | = 0,0% |
 | Abóbora (/kg) | [1,59 € 🏷](https://www.continente.pt/produto/abobora-butternut-sem-residuos-de-pesticidas-continente-7809223.html) | [1,69 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/abobora-manteiga-nossa-fruta-e-legumes-962770.html) | [**0,69 €** 🏷](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/abobora-inteira-kg/401245.html) | = 0,0% |
 | Alho francês (/kg) | [2,69 €](https://www.continente.pt/produto/alho-frances-continente-2076696.html) | [2,84 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/alho-frances-inteiro-embalado-pingo-doce-913025.html) | [**2,49 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/alho-frances-kg-produto-local/158944.html) | = 0,0% |
-| Brócolos (/kg) | [**1,99 €**](https://www.continente.pt/produto/couve-brocolo-continente-2076764.html) | [**1,99 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/brocolos-nossa-fruta-e-legumes-495691.html) | [2,99 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/brocolos-kg/20649.html) | = 0,0% |
+| Brócolos (/kg) | [2,99 €](https://www.continente.pt/produto/couve-brocolo-continente-2076764.html) | [**1,99 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/brocolos-nossa-fruta-e-legumes-495691.html) | [2,99 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/brocolos-kg/20649.html) | = 0,0% |
 | Couve-flor (/kg) | [**1,99 €** 🏷](https://www.continente.pt/produto/couve-flor-continente-2076768.html) | [2,49 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/couve-flor-nossa-fruta-e-legumes-495689.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/couves-brocolos-e-espinafres/couve-flor-auchan-kg/4009931.html) | = 0,0% |
 | Nabos (/kg) | [**2,19 €**](https://www.continente.pt/produto/nabo-sem-rama-continente-2076812.html) | [**2,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/nabos-sem-rama-nossa-fruta-e-legumes-46421.html) | [**2,19 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/nabo-sem-rama-kg/27205.html) | = 0,0% |
 | Salsa fresca (/kg) | [19,80 €](https://www.continente.pt/produto/salsa-fresca-continente-6690952.html) | [19,80 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/salsa-fresca-pingo-doce-953129.html) | [**13,86 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/ervas-aromaticas/salsa-fresca-kg-produto-local/28536.html) | = 0,0% |
@@ -42,13 +42,21 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 ## Maiores variações desde ontem
 
-Sem variações (ou ainda só há um dia de histórico).
+| Produto | Loja | Ontem | Hoje | Var. |
+|---|---|---:|---:|---:|
+| Brócolos — _Couve Brócolo Continente (Quant. Mínima = 600 gr (1 un))_ | Continente | 1,99 € | 2,99 € | ▲ +50,3% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-06** (cobertura 54/54 = 100%), comparada com **2026-12-05**.
+Verificação da recolha de **2026-12-07** (cobertura 54/54 = 100%), comparada com **2026-12-06**.
 
-✅ Sem problemas.
+### ⚠️ Variações suspeitas (mais de 30%)
+
+| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
+|---|---|---:|---:|---:|---|
+| Brócolos | Continente | 1,99 €/kg | 2,99 €/kg | +50% | Couve Brócolo Continente (Quant. Mínima = 600 gr (1 un)) ([ver](https://www.continente.pt/produto/couve-brocolo-continente-2076764.html)) |
+
+Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 16 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 17 dia(s) registado(s).
