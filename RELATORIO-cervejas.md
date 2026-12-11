@@ -1,4 +1,4 @@
-# Cabaz de cervejas — 2026-12-10
+# Cabaz de cervejas — 2026-12-11
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 37,77 € | ▲ +0,1% | — | — | ▲ +0,1% |
-| Continente | 37,77 € | = 0,0% | — | — | ▲ +0,1% |
-| Pingo Doce | 40,25 € | = 0,0% | — | — | ▼ -0,1% |
-| Auchan | 40,88 € | ▲ +3,2% | — | — | ▲ +3,2% |
+| **Melhor preço** (loja mais barata em cada produto) | 37,77 € | = 0,0% | ▲ +0,1% | — | ▲ +0,1% |
+| Continente | 37,77 € | = 0,0% | ▲ +0,1% | — | ▲ +0,1% |
+| Pingo Doce | 40,25 € | = 0,0% | ▼ -0,1% | — | ▼ -0,1% |
+| Auchan | 40,88 € | = 0,0% | ▲ +3,2% | — | ▲ +3,2% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -21,7 +21,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 |---|---:|---:|---:|---:|
 | Super Bock (mini 30×25 cl) (/L) | [**1,99 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-super-bock-mini-6148284.html) | [2,00 € 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-mini-pack-30-super-bock-843702.html) | [**1,99 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-branca-30x0.25l/2471208.html) | = 0,0% |
 | Sagres (mini 30×25 cl) (/L) | [**1,85 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-sagres-mini-5320624.html) | [1,91 € 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-mini-pack-30-sagres-754412.html) | [1,91 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-sagres-branca-mini-30x0.25l/2112285.html) | = 0,0% |
-| Super Bock Stout (6×33 cl) (/L) | [**2,32 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-stout-super-bock-3036104.html) | [**2,32 €** 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-stout-pack-6-super-bock-404625.html) | [**2,32 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-preta/cerveja-super-bock-stout-com-alcool-tara-perdida-6x0.33l/531162.html) | ▲ +2,2% |
+| Super Bock Stout (6×33 cl) (/L) | [**2,32 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-stout-super-bock-3036104.html) | [**2,32 €** 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-stout-pack-6-super-bock-404625.html) | [**2,32 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-preta/cerveja-super-bock-stout-com-alcool-tara-perdida-6x0.33l/531162.html) | = 0,0% |
 | Sagres Preta (mini 10×25 cl) (/L) | [**2,28 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-preta-sagres-mini-7595890.html) | [**2,28 €** 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-preta-mini-pack-10-sagres-942995.html) | [**2,28 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-preta/cerveja-preta-sagres-10x0.25l/3459441.html) | = 0,0% |
 | Super Bock Abadia (6×33 cl) (/L) | [**2,27 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-ruiva-super-bock-abadia-3036389.html) | [**2,27 €** 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-abadia-pack-6-super-bock-505750.html) | [2,32 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-abadia-com-alcool-tara-perdida-6x0.33l/692800.html) | = 0,0% |
 | Sagres Bohemia Original (6×33 cl) (/L) | [**2,52 €** 🏷](https://www.continente.pt/produto/cerveja-com-alcool-bohemia-original-sagres-bohemia-5794563.html) | [**2,52 €** 🏷](https://www.pingodoce.pt/home/produtos/cervejas-e-sidras/cervejas-nacionais/cerveja-com-alcool-bohemia-original-pack-6-sagres-820986.html) | [**2,52 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-sagres-bohemia-original-6x0.33l/2229226.html) | = 0,0% |
@@ -37,20 +37,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Estrella Damm (6×25 cl) — _CERVEJA ESTRELLA DAMM ESPANHA 6X0.25L_ | Auchan | 2,79 € | 3,32 € | ▲ +19,0% |
-| Corona (6×35,5 cl) — _CERVEJA CORONA MÉXICO 6X0.355L_ | Auchan | 4,22 € | 4,69 € | ▲ +11,1% |
-| Carlsberg (6×25 cl) — _CERVEJA CARLSBERG COM ÁLCOOL PACK 6 GARRAFAS 25CL_ | Auchan | 2,53 € | 2,66 € | ▲ +5,1% |
-| Super Bock Stout (6×33 cl) — _CERVEJA SUPER BOCK STOUT COM ÁLCOOL TARA PERDIDA 6X0.33L_ | Auchan | 2,27 € | 2,32 € | ▲ +2,2% |
-| Super Bock Abadia (6×33 cl) — _CERVEJA SUPER BOCK ABADIA COM ÁLCOOL TARA PERDIDA 6X0.33L_ | Auchan | 2,27 € | 2,32 € | ▲ +2,2% |
-| Super Bock 0,0% sem álcool (6×33 cl) — _CERVEJA SEM ÁLCOOL SUPER BOCK PILSENER 0.0% 6X033L_ | Auchan | 2,27 € | 2,32 € | ▲ +2,2% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-10** (cobertura 39/39 = 100%), comparada com **2026-12-09**.
+Verificação da recolha de **2026-12-11** (cobertura 39/39 = 100%), comparada com **2026-12-10**.
 
 ✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/cervejas.html`](docs/cervejas.html) · 7 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/cervejas.html`](docs/cervejas.html) · 8 dia(s) registado(s).
