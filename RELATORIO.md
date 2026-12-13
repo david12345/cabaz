@@ -1,4 +1,4 @@
-# Cabaz de alimentos base — 2026-12-12
+# Cabaz de alimentos base — 2026-12-13
 
 Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 117,61 € | ▼ -0,1% | ▼ -0,8% | — | ▲ +2,8% |
-| Continente | 123,35 € | ▼ -0,3% | ▼ -1,1% | — | ▲ +2,3% |
+| **Melhor preço** (loja mais barata em cada produto) | 117,61 € | = 0,0% | ▼ -0,7% | — | ▲ +2,8% |
+| Continente | 123,35 € | = 0,0% | ▼ -1,1% | — | ▲ +2,3% |
 | Pingo Doce | 125,07 € | = 0,0% | ▼ -9,1% | — | ▼ -10,4% |
-| Auchan | 130,30 € | = 0,0% | ▼ -0,3% | — | ▲ +7,7% |
+| Auchan | 130,40 € | ▲ +0,1% | ▼ -0,1% | — | ▲ +7,7% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 > **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
@@ -24,8 +24,8 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Ovos (classe M/L) (/dúzia) | [2,99 €](https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html) | [3,00 €](https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/ovos-de-solo-classe-m-pingo-doce-889028.html) | [**2,88 €**](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/ovos/ovos-galinhas-criadas-no-solo/ovos-galinhas-solo-auchan-classe-m-24un/446856.html) | = 0,0% |
 | Arroz carolino (/kg) | [**0,89 €**](https://www.continente.pt/produto/arroz-carolino-pack-poupanca-continente-8966612.html) | [1,14 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/arroz/arroz-carolino-cigala-739490.html) | [1,05 €](https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/arroz/arroz-carolino-vida-auchan-extra-longo-branqueado-cultivamos-o-bom-1kg/561427.html) | = 0,0% |
 | Esparguete (/kg) | [**0,99 €**](https://www.continente.pt/produto/massa-esparguete-pack-poupanca-continente-5253941.html) | [**0,99 €**](https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/massa-esparguete-pack-poupanca-pingo-doce-895467.html) | [**0,99 €**](https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/esparguete-aletria-e-meadas/esparguete-auchan-1kg/3771753.html) | = 0,0% |
-| Açúcar branco (/kg) | [**0,85 €**](https://www.continente.pt/produto/acucar-branco-pack-poupanca-continente-8037045.html) | [0,89 €](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/acucar-e-adocante/acucar-branco-granulado-pingo-doce-643460.html) | [0,89 €](https://www.auchan.pt/pt/alimentacao/mercearia/acucar-e-adocante/acucar/acucar-auchan-branco-granulado-1kg/4002491.html) | = 0,0% |
-| Farinha de trigo (/kg) | [**0,65 €** 🏷](https://www.continente.pt/produto/farinha-de-trigo-t65-sem-fermento-pack-poupanca-continente-7557692.html) | [0,79 €](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/farinha-de-trigo-tipo-65-sem-fermento-perola-726416.html) | [1,60 €](https://www.auchan.pt/pt/alimentacao/mercearia/farinha/farinha-trigo/farinha-de-trigo-tipo-65-espiga--5kg/770523.html) | ▼ -9,7% |
+| Açúcar branco (/kg) | [**0,85 €**](https://www.continente.pt/produto/acucar-branco-pack-poupanca-continente-8037045.html) | [0,89 €](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/acucar-e-adocante/acucar-branco-granulado-pingo-doce-643460.html) | [0,99 € 🏷](https://www.auchan.pt/pt/alimentacao/mercearia/acucar-e-adocante/acucar/acucar-sidul-branco-granulado-papel-1kg/332517.html) | = 0,0% |
+| Farinha de trigo (/kg) | [**0,65 €** 🏷](https://www.continente.pt/produto/farinha-de-trigo-t65-sem-fermento-pack-poupanca-continente-7557692.html) | [0,79 €](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/farinha-de-trigo-tipo-65-sem-fermento-perola-726416.html) | [1,60 €](https://www.auchan.pt/pt/alimentacao/mercearia/farinha/farinha-trigo/farinha-de-trigo-tipo-65-espiga--5kg/770523.html) | = 0,0% |
 | Azeite virgem extra (/L) | [**4,53 €** 🏷](https://www.continente.pt/produto/azeite-virgem-extra-continente-6028467.html) | [**4,53 €** 🏷](https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/azeite/azeite-virgem-extra-nossas-planicies-pingo-doce-705656.html) | [4,75 € 🏷](https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/azeite-virgem-e-extra-virgem/azeite-oliveira-da-serra-virgem-extra-classico-2l/551704.html) | = 0,0% |
 | Óleo alimentar (/L) | [**1,45 €** 🏷](https://www.continente.pt/produto/oleo-alimentar-frigi-8965670.html) | [1,55 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/oleo/oleo-alimentar-apetite-703571.html) | [1,55 € 🏷](https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/oleo-girassol-amendoim-e-vegetal/oleo-alimentar-frigi--1l/5852.html) | = 0,0% |
 | Manteiga com sal (/kg) | [**7,96 €**](https://www.continente.pt/produto/manteiga-com-sal-continente-8696605.html) | [**7,96 €**](https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/manteiga-com-sal-pingo-doce-893201.html) | [**7,96 €** 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/manteiga-cremes-e-margarina/manteiga/manteiga-gresso-com-sal-250g/358612.html) | = 0,0% |
@@ -54,14 +54,15 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Cenoura — _Cenoura Continente (emb. 1 kg)_ | Continente | 1,19 € | 0,95 € | ▼ -20,2% |
-| Farinha de trigo — _Farinha de Trigo T65 Sem Fermento Pack Poupança Continente (emb. 5 kg)_ | Continente | 0,72 € | 0,65 € | ▼ -9,7% |
+| Açúcar branco — _AÇÚCAR SIDUL BRANCO GRANULADO PAPEL 1KG_ | Auchan | 0,89 € | 0,99 € | ▲ +11,2% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-12** (cobertura 81/81 = 100%), comparada com **2026-12-11**.
+Verificação da recolha de **2026-12-13** (cobertura 81/81 = 100%), comparada com **2026-12-12**.
 
-✅ Sem problemas.
+### 🔄 Trocas de produto (sem variação suspeita)
+
+- **Açúcar branco** @ Auchan: AÇÚCAR AUCHAN BRANCO GRANULADO 1KG → AÇÚCAR SIDUL BRANCO GRANULADO PAPEL 1KG (0,89 € → 0,99 €/kg, +11%)
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 27 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 28 dia(s) registado(s).

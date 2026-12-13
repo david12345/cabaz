@@ -1,4 +1,4 @@
-# Cabaz de vinhos maduros — 2026-12-12
+# Cabaz de vinhos maduros — 2026-12-13
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -10,7 +10,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 |---|---:|---:|---:|---:|---:|
 | **Melhor preço** (loja mais barata em cada produto) | 117,03 € | = 0,0% | ▼ -2,5% | — | ▼ -2,5% |
 | Continente | 128,05 € | = 0,0% | ▲ +1,4% | — | ▲ +1,4% |
-| Pingo Doce | 130,95 € | = 0,0% | ▲ +3,8% | — | ▲ +3,8% |
+| Pingo Doce | 128,95 € | ▼ -1,5% | ▲ +2,2% | — | ▲ +2,2% |
 | Auchan | 117,03 € | = 0,0% | ▼ -9,3% | — | ▼ -9,3% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
@@ -31,7 +31,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 | Marquês de Marialva Baga Reserva tinto (Bairrada) (/garrafa 0,75 L) | [**8,99 €** 🏷](https://www.continente.pt/produto/marques-de-marialva-baga-reserva-bairrada-vinho-tinto-2733443.html) | [9,99 €](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-bairrada-marques-de-marialva-baga-marques-de-marialva-528359.html) | [**8,99 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-marques-de-marialva-baga-reserva-0.75l/873447.html) | = 0,0% |
 | Cabeça de Toiro Reserva tinto (Tejo) (/garrafa 0,75 L) | [5,79 € 🏷](https://www.continente.pt/produto/cabeca-de-toiro-reserva-tejo-vinho-tinto-6418169.html) | [5,69 € 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-tejo-cabeca-de-toiro-reserva-cabeca-de-toiro-675282.html) | [**5,29 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-cabeca-de-toiro-reserva-tejo-0.75l/4215.html) | = 0,0% |
 | Porta 6 tinto (Lisboa) (/garrafa 0,75 L) | [**3,99 €** 🏷](https://www.continente.pt/produto/porta-6-lisboa-vinho-tinto-7243155.html) | [**3,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-lisboa-porta-6-porta-6-848622.html) | [**3,99 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-porta-6-lisboa-0.75l/3468210.html) | = 0,0% |
-| Monte Velho branco (Alentejo) (/garrafa 0,75 L) | [**3,99 €** 🏷](https://www.continente.pt/produto/monte-velho-alentejano-vinho-branco-2051006.html) | [5,99 €](https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-alentejo-monte-velho-monte-velho-27730.html) | [**3,99 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-monte-velho-alentejo-0.75l/22095.html) | = 0,0% |
+| Monte Velho branco (Alentejo) (/garrafa 0,75 L) | [**3,99 €** 🏷](https://www.continente.pt/produto/monte-velho-alentejano-vinho-branco-2051006.html) | [**3,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-alentejo-monte-velho-monte-velho-27730.html) | [**3,99 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-monte-velho-alentejo-0.75l/22095.html) | = 0,0% |
 | Planalto Reserva branco (Douro) (/garrafa 0,75 L) | [5,99 €](https://www.continente.pt/produto/planalto-reserva-douro-vinho-branco-2050172.html) | [5,99 €](https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-douro-planalto-reserva-planalto-62804.html) | [**4,79 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-planalto-douro-0.75l/38577.html) | = 0,0% |
 | Papa Figos branco (Douro) (/garrafa 0,75 L) | [8,49 €](https://www.continente.pt/produto/papa-figos-douro-vinho-branco-6274693.html) | [8,49 €](https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-douro-papa-figos-papa-figos-847457.html) | [**6,79 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-papa-figos-douro-0.75l/2485590.html) | = 0,0% |
 | Esporão Reserva branco (Alentejo) (/garrafa 0,75 L) | [**14,99 €** 🏷](https://www.continente.pt/produto/esporao-reserva-biologico-alentejo-vinho-branco-5320425.html) | [**14,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-alentejo-esporao-reserva-esporao-62720.html) | [**14,99 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-esporao-reserva-0.75l/22080.html) | = 0,0% |
@@ -40,13 +40,21 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 
 ## Maiores variações desde ontem
 
-Sem variações (ou ainda só há um dia de histórico).
+| Produto | Loja | Ontem | Hoje | Var. |
+|---|---|---:|---:|---:|
+| Monte Velho branco (Alentejo) — _Vinho Branco Alentejo Monte Velho Monte Velho (0.75 L)_ | Pingo Doce | 5,99 € | 3,99 € | ▼ -33,4% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-12** (cobertura 48/48 = 100%), comparada com **2026-12-11**.
+Verificação da recolha de **2026-12-13** (cobertura 48/48 = 100%), comparada com **2026-12-12**.
 
-✅ Sem problemas.
+### ⚠️ Variações suspeitas (mais de 30%)
+
+| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
+|---|---|---:|---:|---:|---|
+| Monte Velho branco (Alentejo) | Pingo Doce | 7,99 €/L | 5,32 €/L | -33% | Vinho Branco Alentejo Monte Velho Monte Velho (0.75 L) ([ver](https://www.pingodoce.pt/home/produtos/vinhos/vinho-branco/vinho-branco-alentejo-monte-velho-monte-velho-27730.html)) |
+
+Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 11 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 12 dia(s) registado(s).
