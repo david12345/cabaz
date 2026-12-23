@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-22
+# Cabaz extra — 2026-12-23
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 136,92 € | = 0,0% | ▲ +0,1% | ▲ +0,4% | ▲ +0,4% |
-| Continente | 160,69 € | = 0,0% | ▼ -0,1% | ▲ +2,1% | ▲ +2,1% |
-| Pingo Doce | 182,66 € | = 0,0% | ▼ -6,9% | ▼ -9,6% | ▼ -9,6% |
-| Auchan | 140,89 € | ▼ -2,4% | ▼ -2,0% | ▼ -1,6% | ▼ -1,6% |
+| **Melhor preço** (loja mais barata em cada produto) | 136,92 € | = 0,0% | ▼ -0,1% | ▲ +0,4% | ▲ +0,4% |
+| Continente | 160,69 € | = 0,0% | = 0,0% | ▲ +2,1% | ▲ +2,1% |
+| Pingo Doce | 182,66 € | = 0,0% | = 0,0% | ▼ -9,6% | ▼ -9,6% |
+| Auchan | 140,89 € | = 0,0% | ▼ -2,0% | ▼ -1,6% | ▼ -1,6% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -42,15 +42,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Sabonete Feno (sólido) — _SABONETE SÓLIDO REGULAR FENO DE PORTUGAL 4X90 G_ | Auchan | 13,86 € | 10,42 € | ▼ -24,8% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-22** (cobertura 54/54 = 100%), comparada com **2026-12-21**.
+Verificação da recolha de **2026-12-23** (cobertura 54/54 = 100%), comparada com **2026-12-22**.
 
 ✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 32 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 33 dia(s) registado(s).
