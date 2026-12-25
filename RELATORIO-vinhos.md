@@ -1,4 +1,4 @@
-# Cabaz de vinhos maduros — 2026-12-24
+# Cabaz de vinhos maduros — 2026-12-25
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 101,28 € | = 0,0% | ▼ -5,3% | — | ▼ -15,6% |
-| Continente | 112,03 € | = 0,0% | = 0,0% | — | ▼ -11,3% |
-| Pingo Doce | 101,89 € | = 0,0% | ▼ -5,5% | — | ▼ -19,2% |
-| Auchan | 120,34 € | ▲ +2,6% | ▲ +2,8% | — | ▼ -6,7% |
+| **Melhor preço** (loja mais barata em cada produto) | 101,28 € | = 0,0% | = 0,0% | — | ▼ -15,6% |
+| Continente | 112,03 € | = 0,0% | ▲ +1,8% | — | ▼ -11,3% |
+| Pingo Doce | 101,89 € | = 0,0% | ▼ -1,9% | — | ▼ -19,2% |
+| Auchan | 118,84 € | ▼ -1,2% | ▲ +1,5% | — | ▼ -7,9% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -25,7 +25,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 | Esporão Reserva tinto (Alentejo) (/garrafa 0,75 L) | [14,99 € 🏷](https://www.continente.pt/produto/esporao-reserva-biologico-alentejo-vinho-tinto-5409751.html) | [**11,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-esporao-reserva-esporao-62434.html) | [15,99 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-esporao-reserva-alentejo-0.75l/22083.html) | = 0,0% |
 | Papa Figos tinto (Douro) (/garrafa 0,75 L) | [**6,35 €** 🏷](https://www.continente.pt/produto/papa-figos-douro-vinho-tinto-4952282.html) | [**6,35 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-papa-figos-papa-figos-698741.html) | [6,79 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-papa-figos-douro-0.75l/1084890.html) | = 0,0% |
 | Crasto tinto (Douro) (/garrafa 0,75 L) | [**8,99 €** 🏷](https://www.continente.pt/produto/crasto-douro-vinho-tinto-5372684.html) | [**8,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-quinta-do-crasto-quinta-do-crasto-968018.html) | [11,99 €](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-crasto-doc-douro-0.75l/402411.html) | = 0,0% |
-| Duas Quintas tinto (Douro) (/garrafa 0,75 L) | [15,99 €](https://www.continente.pt/produto/duas-quintas-douro-vinho-tinto-5334268.html) | [**11,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-duas-quintas-duas-quintas-421207.html) | [15,09 €](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-duas-quintas-douro-0.75l/300191.html) | = 0,0% |
+| Duas Quintas tinto (Douro) (/garrafa 0,75 L) | [15,99 €](https://www.continente.pt/produto/duas-quintas-douro-vinho-tinto-5334268.html) | [**11,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-duas-quintas-duas-quintas-421207.html) | [13,58 €](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-duas-quintas-douro-0.75l/300191.html) | = 0,0% |
 | Cabriz Colheita Selecionada tinto (Dão) (/garrafa 0,75 L) | [3,99 € 🏷](https://www.continente.pt/produto/cabriz-colheita-seleccionada-dao-vinho-tinto-2610397.html) | [**2,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-dao-cabriz-colheita-selecionada-cabriz-383219.html) | [3,99 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-cabriz-dao-0.75l/491390.html) | = 0,0% |
 | Periquita tinto (Península de Setúbal) (/garrafa 0,75 L) | [3,74 € 🏷](https://www.continente.pt/produto/periquita-peninsula-de-setubal-vinho-tinto-2050021.html) | [3,69 € 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-peninsula-de-setubal-periquita-periquita-62430.html) | [**3,49 €**](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-periquita-peninsula-setubal-0.75l/28689.html) | = 0,0% |
 | Marquês de Marialva Baga Reserva tinto (Bairrada) (/garrafa 0,75 L) | [**7,49 €** 🏷](https://www.continente.pt/produto/marques-de-marialva-baga-reserva-bairrada-vinho-tinto-2733443.html) | [**7,49 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-bairrada-marques-de-marialva-baga-marques-de-marialva-528359.html) | [8,99 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-marques-de-marialva-baga-reserva-0.75l/873447.html) | = 0,0% |
@@ -42,21 +42,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Monte Velho branco (Alentejo) — _VINHO BRANCO MONTE VELHO ALENTEJO 0.75L_ | Auchan | 3,99 € | 5,99 € | ▲ +50,2% |
-| Porta da Ravessa tinto (Alentejo) — _VINHO TINTO PORTA DA RAVESSA ALENTEJO 0.75L_ | Auchan | 3,19 € | 2,69 € | ▼ -15,5% |
-| Duas Quintas tinto (Douro) — _VINHO TINTO DUAS QUINTAS DOURO 0.75L_ | Auchan | 13,58 € | 15,09 € | ▲ +11,1% |
+| Duas Quintas tinto (Douro) — _VINHO TINTO DUAS QUINTAS DOURO 0.75L_ | Auchan | 15,09 € | 13,58 € | ▼ -10,0% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-24** (cobertura 48/48 = 100%), comparada com **2026-12-23**.
+Verificação da recolha de **2026-12-25** (cobertura 48/48 = 100%), comparada com **2026-12-24**.
 
-### ⚠️ Variações suspeitas (mais de 30%)
-
-| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
-|---|---|---:|---:|---:|---|
-| Monte Velho branco (Alentejo) | Auchan | 5,32 €/L | 7,99 €/L | +50% | VINHO BRANCO MONTE VELHO ALENTEJO 0.75L ([ver](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-brancos/vinho-branco-monte-velho-alentejo-0.75l/22095.html)) |
-
-Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 23 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 24 dia(s) registado(s).

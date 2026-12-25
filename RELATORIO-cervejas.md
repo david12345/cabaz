@@ -1,4 +1,4 @@
-# Cabaz de cervejas — 2026-12-24
+# Cabaz de cervejas — 2026-12-25
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md)
 
@@ -9,9 +9,9 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
 | **Melhor preço** (loja mais barata em cada produto) | 37,67 € | = 0,0% | ▼ -0,4% | — | ▼ -0,1% |
-| Continente | 37,68 € | = 0,0% | ▼ -0,4% | — | ▼ -0,1% |
+| Continente | 37,68 € | = 0,0% | ▼ -0,6% | — | ▼ -0,1% |
 | Pingo Doce | 38,86 € | = 0,0% | = 0,0% | — | ▼ -3,6% |
-| Auchan | 39,82 € | ▼ -2,6% | ▼ -2,6% | — | ▲ +0,6% |
+| Auchan | 39,82 € | = 0,0% | ▼ -2,6% | — | ▲ +0,6% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -37,17 +37,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 13 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Estrella Damm (6×25 cl) — _CERVEJA ESTRELLA DAMM ESPANHA 6X0.25L_ | Auchan | 3,32 € | 2,79 € | ▼ -16,0% |
-| Corona (6×35,5 cl) — _CERVEJA CORONA MÉXICO 6X0.355L_ | Auchan | 4,69 € | 4,22 € | ▼ -10,0% |
-| Sagres (mini 30×25 cl) — _CERVEJA SAGRES BRANCA MINI 30X0.25L_ | Auchan | 1,91 € | 1,85 € | ▼ -3,1% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-24** (cobertura 39/39 = 100%), comparada com **2026-12-23**.
+Verificação da recolha de **2026-12-25** (cobertura 39/39 = 100%), comparada com **2026-12-24**.
 
 ✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/cervejas.html`](docs/cervejas.html) · 21 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/cervejas.html`](docs/cervejas.html) · 22 dia(s) registado(s).

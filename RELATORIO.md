@@ -1,4 +1,4 @@
-# Cabaz de alimentos base — 2026-12-24
+# Cabaz de alimentos base — 2026-12-25
 
 Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 115,90 € | ▼ -0,6% | ▼ -1,9% | ▲ +0,6% | ▲ +1,3% |
-| Continente | 128,92 € | = 0,0% | ▲ +0,6% | ▲ +7,3% | ▲ +6,9% |
-| Pingo Doce | 124,16 € | = 0,0% | ▼ -0,3% | ▼ -11,7% | ▼ -11,1% |
-| Auchan | 129,29 € | ▼ -0,7% | ▼ -1,0% | ▲ +6,3% | ▲ +6,8% |
+| **Melhor preço** (loja mais barata em cada produto) | 115,90 € | = 0,0% | ▼ -0,7% | ▲ +0,7% | ▲ +1,3% |
+| Continente | 128,92 € | = 0,0% | ▲ +1,8% | ▲ +7,3% | ▲ +6,9% |
+| Pingo Doce | 124,16 € | = 0,0% | = 0,0% | ▼ -3,6% | ▼ -11,1% |
+| Auchan | 129,21 € | ▼ -0,1% | ▼ -1,1% | ▲ +6,2% | ▲ +6,8% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 > **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
@@ -35,14 +35,14 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Pescada congelada (/kg) | [6,99 €](https://www.continente.pt/produto/posta-de-pescada-do-cabo-ultracongelada-8190230.html) | [**5,99 €**](https://www.pingodoce.pt/home/produtos/peixaria/peixe/pescada/pescada-do-pacifico-a-granel-congelada-nossa-peixaria-976776.html) | [**5,99 €**](https://www.auchan.pt/pt/congelados/peixe/peixe-inteiro/pescada-congelada-argentina600900-kg/153443.html) | = 0,0% |
 | Bacalhau (/kg) | [21,99 €](https://www.continente.pt/produto/bacalhau-graudo-1-noruega-seco-2202534.html) | [**19,99 €** 🏷](https://www.pingodoce.pt/home/produtos/peixaria/bacalhau/bacalhau-salgado-seco/bacalhau-graudo-1%C2%AA-noruega-nossa-peixaria-961838.html) | [21,99 €](https://www.auchan.pt/pt/produtos-frescos/peixaria/bacalhau/bacalhau-graudo-noruega-kg/100949.html) | = 0,0% |
 | Atum em óleo (/kg) | [**9,98 €**](https://www.continente.pt/produto/atum-posta-em-oleo-vegetal-continente-8061421.html) | [14,87 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-em-oleo-vegetal-ramirez-914809.html) | [12,36 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-bingo-em-oleo-vegetal-110%2872%29g/3451648.html) | = 0,0% |
-| Batata (/kg) | [**1,12 €**](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [**1,12 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html) | = 0,0% |
-| Cebola (/kg) | [**1,15 €**](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,24 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-auchan-2-kg/3653518.html) | = 0,0% |
+| Batata (/kg) | [**1,12 €**](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [1,25 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-vermelha-para-assar-2kg/182530.html) | = 0,0% |
+| Cebola (/kg) | [**1,15 €**](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,29 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-kg/21946.html) | = 0,0% |
 | Cenoura (/kg) | [1,19 €](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [1,00 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [**0,89 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-kg/3374234.html) | = 0,0% |
 | Tomate (/kg) | [**1,69 €**](https://www.continente.pt/produto/tomate-zero-desperdicio-continente-7706614.html) | [2,19 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-alongado--57%2F67-nossa-fruta-e-legumes-46397.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html) | = 0,0% |
 | Banana (/kg) | [**1,19 €**](https://www.continente.pt/produto/banana-continente-2597619.html) | [**1,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/banana-importada-nossa-fruta-e-legumes-43218.html) | [**1,19 €**](https://www.auchan.pt/pt/produtos-frescos/fruta/banana-e-frutos-tropicais/banana-del-monte-kg/234229.html) | = 0,0% |
-| Maçã (/kg) | [1,89 €](https://www.continente.pt/produto/maca-gala-sem-residuos-de-pesticidas-continente-7683300.html) | [**1,66 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/maca-gala-embalada-nossa-fruta-e-legumes-952933.html) | [1,99 €](https://www.auchan.pt/pt/produtos-frescos/fruta/macas-peras-e-uvas/maca-gala-alcobaca-igp-auchan-1-kg/3355854.html) | = 0,0% |
+| Maçã (/kg) | [1,89 €](https://www.continente.pt/produto/maca-gala-sem-residuos-de-pesticidas-continente-7683300.html) | [**1,66 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/maca-gala-embalada-nossa-fruta-e-legumes-952933.html) | [1,73 €](https://www.auchan.pt/pt/produtos-frescos/fruta/macas-peras-e-uvas/maca-gala-1.5kg/219904.html) | = 0,0% |
 | Iogurte natural (/kg) | [1,49 €](https://www.continente.pt/produto/iogurte-natural-continente-6804954.html) | [**1,39 €**](https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-natural-pack-8-pingo-doce-969872.html) | [**1,39 €**](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/iogurtes/magros-e-naturais/iogurte-auchan-natural-8x125g/1042304.html) | = 0,0% |
-| Queijo flamengo fatiado (/kg) | [7,98 €](https://www.continente.pt/produto/queijo-flamengo-fatiado-continente-2888438.html) | [7,79 €](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/queijos/queijo-fatiado-e-bola%E2%80%8B/queijo-flamengo-%28pedido-ao-balcao%29-pingo-doce-353195.html) | [**7,11 €**](https://www.auchan.pt/pt/produtos-frescos/queijaria/queijo-fatiado-e-barra/queijo-campainha-flamengo-fatiado-800g/1127256.html) | ▼ -8,7% |
+| Queijo flamengo fatiado (/kg) | [7,98 €](https://www.continente.pt/produto/queijo-flamengo-fatiado-continente-2888438.html) | [7,79 €](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/queijos/queijo-fatiado-e-bola%E2%80%8B/queijo-flamengo-%28pedido-ao-balcao%29-pingo-doce-353195.html) | [**7,11 €**](https://www.auchan.pt/pt/produtos-frescos/queijaria/queijo-fatiado-e-barra/queijo-campainha-flamengo-fatiado-800g/1127256.html) | = 0,0% |
 | Fiambre (/kg) | [7,73 €](https://www.continente.pt/produto/fiambre-da-pa-fatiado-pack-familiar-continente-7458345.html) | [**5,95 €** 🏷](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/charcutaria/fiambre-mortadela-e-chouricao%E2%80%8B/fiambre-corrente-fatiado-porminho-725396.html) | [6,75 €](https://www.auchan.pt/pt/produtos-frescos/charcutaria/fiambre-de-porco/fiambre-corrente-polegar-fatias-200g/3679704.html) | = 0,0% |
 | Feijão (lata/frasco) (/kg) | [**2,10 €** 🏷](https://www.continente.pt/produto/feijao-preto-cozido-continente-2859762.html) | [2,13 €](https://www.pingodoce.pt/home/produtos/mercearia/conservas/feijao-grao-e-outros/feijao-manteiga-cozido-em-frasco-pingo-doce-353390.html) | [2,21 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/cogumelo-milho-ervilha-feijao-e-outros/feijao-preto-auchan-cozido-820%28520%29g/640417.html) | = 0,0% |
 | Café moído (/kg) | [11,80 €](https://www.continente.pt/produto/cafe-moido-moagem-universal-intenso-int-10-continente-8773239.html) | [11,80 €](https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/cafe-moido-e-grao/cafe-moido-moagem-universal-envolvente-pingo-doce-961052.html) | [**11,77 €**](https://www.auchan.pt/pt/alimentacao/mercearia/cafe-cha-e-infusao/cafe-de-maquina-grao-e-pastilhas/cafe-moido-delta-mistura-peninsular-220-g/3633072.html) | = 0,0% |
@@ -54,21 +54,19 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Cebola — _CEBOLA AUCHAN 2 KG_ | Auchan | 1,59 € | 1,24 € | ▼ -22,0% |
-| Maçã — _MAÇÃ GALA ALCOBAÇA IGP AUCHAN 1 KG_ | Auchan | 1,69 € | 1,99 € | ▲ +17,8% |
-| Queijo flamengo fatiado — _QUEIJO CAMPAINHA FLAMENGO FATIADO 800G_ | Auchan | 7,89 € | 7,11 € | ▼ -9,9% |
-| Batata — _BATATA AUCHAN 5 KG_ | Auchan | 1,19 € | 1,12 € | ▼ -5,9% |
+| Maçã — _MAÇÃ GALA 1.5KG_ | Auchan | 1,99 € | 1,73 € | ▼ -13,1% |
+| Batata — _BATATA VERMELHA PARA ASSAR 2KG_ | Auchan | 1,12 € | 1,25 € | ▲ +11,6% |
+| Cebola — _CEBOLA KG_ | Auchan | 1,24 € | 1,29 € | ▲ +4,0% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-24** (cobertura 81/81 = 100%), comparada com **2026-12-23**.
+Verificação da recolha de **2026-12-25** (cobertura 81/81 = 100%), comparada com **2026-12-24**.
 
 ### 🔄 Trocas de produto (sem variação suspeita)
 
-- **Batata** @ Auchan: BATATA BRANCA LAVADA KG → BATATA AUCHAN 5 KG (1,19 € → 1,12 €/kg, -6%)
-- **Cebola** @ Auchan: CEBOLA KG → CEBOLA AUCHAN 2 KG (1,59 € → 1,24 €/kg, -22%)
-- **Cenoura** @ Auchan: CENOURA AUCHAN CULTIVAMOS O BOM 1 KG → CENOURA AUCHAN CULTIVAMOS O BOM KG (0,89 € → 0,89 €/kg, +0%)
-- **Queijo flamengo fatiado** @ Auchan: QUEIJO FLAMENGO POLEGAR FATIADO KG → QUEIJO CAMPAINHA FLAMENGO FATIADO 800G (7,89 € → 7,11 €/kg, -10%)
+- **Batata** @ Auchan: BATATA AUCHAN 5 KG → BATATA VERMELHA PARA ASSAR 2KG (1,12 € → 1,25 €/kg, +12%)
+- **Cebola** @ Auchan: CEBOLA AUCHAN 2 KG → CEBOLA KG (1,24 € → 1,29 €/kg, +4%)
+- **Maçã** @ Auchan: MAÇÃ GALA ALCOBAÇA IGP AUCHAN 1 KG → MAÇÃ GALA 1.5KG (1,99 € → 1,73 €/kg, -13%)
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 39 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 40 dia(s) registado(s).
