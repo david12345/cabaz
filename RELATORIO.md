@@ -1,4 +1,4 @@
-# Cabaz de alimentos base — 2026-12-25
+# Cabaz de alimentos base — 2026-12-26
 
 Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 115,90 € | = 0,0% | ▼ -0,7% | ▲ +0,7% | ▲ +1,3% |
-| Continente | 128,92 € | = 0,0% | ▲ +1,8% | ▲ +7,3% | ▲ +6,9% |
-| Pingo Doce | 124,16 € | = 0,0% | = 0,0% | ▼ -3,6% | ▼ -11,1% |
-| Auchan | 129,21 € | ▼ -0,1% | ▼ -1,1% | ▲ +6,2% | ▲ +6,8% |
+| **Melhor preço** (loja mais barata em cada produto) | 115,68 € | ▼ -0,2% | ▼ -0,9% | = 0,0% | ▲ +1,1% |
+| Continente | 127,79 € | ▼ -0,9% | ▲ +1,0% | ▲ +6,3% | ▲ +6,0% |
+| Pingo Doce | 124,16 € | = 0,0% | = 0,0% | ▼ -3,7% | ▼ -11,1% |
+| Auchan | 129,03 € | ▼ -0,1% | ▼ -1,2% | ▲ +5,1% | ▲ +6,6% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 > **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
@@ -26,17 +26,17 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Esparguete (/kg) | [**0,99 €**](https://www.continente.pt/produto/massa-esparguete-pack-poupanca-continente-5253941.html) | [**0,99 €**](https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/massa-esparguete-pack-poupanca-pingo-doce-895467.html) | [**0,99 €**](https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/esparguete-aletria-e-meadas/esparguete-auchan-1kg/3771753.html) | = 0,0% |
 | Açúcar branco (/kg) | [**0,85 €**](https://www.continente.pt/produto/acucar-branco-pack-poupanca-continente-8037045.html) | [0,89 €](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/acucar-e-adocante/acucar-branco-granulado-pingo-doce-643460.html) | [0,89 €](https://www.auchan.pt/pt/alimentacao/mercearia/acucar-e-adocante/acucar/acucar-auchan-branco-granulado-1kg/4002491.html) | = 0,0% |
 | Farinha de trigo (/kg) | [**0,65 €** 🏷](https://www.continente.pt/produto/farinha-de-trigo-t65-sem-fermento-pack-poupanca-continente-7557692.html) | [1,39 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/farinha-de-trigo-tipo-65-sem-fermento-espiga-11006.html) | [1,60 €](https://www.auchan.pt/pt/alimentacao/mercearia/farinha/farinha-trigo/farinha-de-trigo-tipo-65-espiga--5kg/770523.html) | = 0,0% |
-| Azeite virgem extra (/L) | [4,64 € 🏷](https://www.continente.pt/produto/azeite-virgem-extra-selecionado-oliveira-da-serra-8965774.html) | [**4,53 €**](https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/azeite/azeite-virgem-extra-nossas-planicies-pingo-doce-705656.html) | [**4,53 €**](https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/azeite-virgem-e-extra-virgem/azeite-virgem-extra-auchan-3-l/3829991.html) | = 0,0% |
+| Azeite virgem extra (/L) | [**4,53 €** 🏷](https://www.continente.pt/produto/azeite-virgem-extra-continente-6028467.html) | [**4,53 €**](https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/azeite/azeite-virgem-extra-nossas-planicies-pingo-doce-705656.html) | [**4,53 €**](https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/azeite-virgem-e-extra-virgem/azeite-virgem-extra-auchan-3-l/3829991.html) | = 0,0% |
 | Óleo alimentar (/L) | [1,55 €](https://www.continente.pt/produto/oleo-alimentar-gesi-4603911.html) | [**1,49 €** 🏷](https://www.pingodoce.pt/home/produtos/mercearia/azeite-oleo-e-vinagre/oleo/oleo-alimentar-apetite-703571.html) | [1,55 € 🏷](https://www.auchan.pt/pt/alimentacao/mercearia/azeite-oleo-e-vinagre/oleo-girassol-amendoim-e-vegetal/oleo-alimentar-frigi--1l/5852.html) | = 0,0% |
 | Manteiga com sal (/kg) | [**7,96 €**](https://www.continente.pt/produto/manteiga-com-sal-continente-8696605.html) | [**7,96 €**](https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/manteiga-com-sal-pingo-doce-893201.html) | [**7,96 €** 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/manteiga-cremes-e-margarina/manteiga/manteiga-gresso-com-sal-250g/358612.html) | = 0,0% |
 | Frango inteiro (/kg) | [**2,49 €**](https://www.continente.pt/produto/frango-inteiro-com-miudos-continente-8780471.html) | [**2,49 €**](https://www.pingodoce.pt/home/produtos/talho/aves/frango/frango-inteiro-com-miudos-nosso-talho-378378.html) | [**2,49 €**](https://www.auchan.pt/pt/produtos-frescos/talho/frango-e-galinha/frango-inteiro-com-miudos-em-saco-auchan-kg/2696374.html) | = 0,0% |
-| Carne de porco (lombo) (/kg) | [5,29 €](https://www.continente.pt/produto/lombo-de-porco-sem-osso-para-assar-continente-2525325.html) | [**4,49 €** 🏷](https://www.pingodoce.pt/home/produtos/talho/porco/lombo-de-porco-embalado-nosso-talho-980664.html) | [4,99 €](https://www.auchan.pt/pt/produtos-frescos/talho/porco/porco-nacional-lombo--s-osso-kg/25666.html) | = 0,0% |
+| Carne de porco (lombo) (/kg) | [**4,49 €** 🏷](https://www.continente.pt/produto/lombo-de-porco-sem-osso-para-assar-continente-2525325.html) | [**4,49 €** 🏷](https://www.pingodoce.pt/home/produtos/talho/porco/lombo-de-porco-embalado-nosso-talho-980664.html) | [4,99 €](https://www.auchan.pt/pt/produtos-frescos/talho/porco/porco-nacional-lombo--s-osso-kg/25666.html) | = 0,0% |
 | Bife da vazia de bovino (/kg) | [19,99 €](https://www.continente.pt/produto/bife-da-vazia-de-novilho-continente-7411347.html) | [**14,99 €** 🏷](https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/novilho-e-bovino/bife-da-vazia-europa-nosso-talho-665775.html) | [19,99 €](https://www.auchan.pt/pt/produtos-frescos/talho/vitela-e-novilho/bife-da-vazia-de-bovino-auchan-kg/3982532.html) | = 0,0% |
 | Pescada congelada (/kg) | [6,99 €](https://www.continente.pt/produto/posta-de-pescada-do-cabo-ultracongelada-8190230.html) | [**5,99 €**](https://www.pingodoce.pt/home/produtos/peixaria/peixe/pescada/pescada-do-pacifico-a-granel-congelada-nossa-peixaria-976776.html) | [**5,99 €**](https://www.auchan.pt/pt/congelados/peixe/peixe-inteiro/pescada-congelada-argentina600900-kg/153443.html) | = 0,0% |
 | Bacalhau (/kg) | [21,99 €](https://www.continente.pt/produto/bacalhau-graudo-1-noruega-seco-2202534.html) | [**19,99 €** 🏷](https://www.pingodoce.pt/home/produtos/peixaria/bacalhau/bacalhau-salgado-seco/bacalhau-graudo-1%C2%AA-noruega-nossa-peixaria-961838.html) | [21,99 €](https://www.auchan.pt/pt/produtos-frescos/peixaria/bacalhau/bacalhau-graudo-noruega-kg/100949.html) | = 0,0% |
 | Atum em óleo (/kg) | [**9,98 €**](https://www.continente.pt/produto/atum-posta-em-oleo-vegetal-continente-8061421.html) | [14,87 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-em-oleo-vegetal-ramirez-914809.html) | [12,36 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-bingo-em-oleo-vegetal-110%2872%29g/3451648.html) | = 0,0% |
-| Batata (/kg) | [**1,12 €**](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [1,25 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-vermelha-para-assar-2kg/182530.html) | = 0,0% |
-| Cebola (/kg) | [**1,15 €**](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,29 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-kg/21946.html) | = 0,0% |
+| Batata (/kg) | [**0,90 €** 🏷](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [1,12 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html) | ▼ -19,6% |
+| Cebola (/kg) | [**1,15 €**](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,24 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-auchan-2-kg/3653518.html) | = 0,0% |
 | Cenoura (/kg) | [1,19 €](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [1,00 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [**0,89 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-kg/3374234.html) | = 0,0% |
 | Tomate (/kg) | [**1,69 €**](https://www.continente.pt/produto/tomate-zero-desperdicio-continente-7706614.html) | [2,19 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-alongado--57%2F67-nossa-fruta-e-legumes-46397.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html) | = 0,0% |
 | Banana (/kg) | [**1,19 €**](https://www.continente.pt/produto/banana-continente-2597619.html) | [**1,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/banana-importada-nossa-fruta-e-legumes-43218.html) | [**1,19 €**](https://www.auchan.pt/pt/produtos-frescos/fruta/banana-e-frutos-tropicais/banana-del-monte-kg/234229.html) | = 0,0% |
@@ -54,19 +54,21 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Maçã — _MAÇÃ GALA 1.5KG_ | Auchan | 1,99 € | 1,73 € | ▼ -13,1% |
-| Batata — _BATATA VERMELHA PARA ASSAR 2KG_ | Auchan | 1,12 € | 1,25 € | ▲ +11,6% |
-| Cebola — _CEBOLA KG_ | Auchan | 1,24 € | 1,29 € | ▲ +4,0% |
+| Batata — _Batata Zero Desperdício Continente (emb. 4 kg)_ | Continente | 1,12 € | 0,90 € | ▼ -19,6% |
+| Carne de porco (lombo) — _Lombo de Porco sem Osso para Assar Continente (emb. 1,89 kg (aprox.))_ | Continente | 5,29 € | 4,49 € | ▼ -15,1% |
+| Batata — _BATATA AUCHAN 5 KG_ | Auchan | 1,25 € | 1,12 € | ▼ -10,4% |
+| Cebola — _CEBOLA AUCHAN 2 KG_ | Auchan | 1,29 € | 1,24 € | ▼ -3,9% |
+| Azeite virgem extra — _Azeite Virgem Extra Continente (emb. 3 lt)_ | Continente | 4,64 € | 4,53 € | ▼ -2,4% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-25** (cobertura 81/81 = 100%), comparada com **2026-12-24**.
+Verificação da recolha de **2026-12-26** (cobertura 81/81 = 100%), comparada com **2026-12-25**.
 
 ### 🔄 Trocas de produto (sem variação suspeita)
 
-- **Batata** @ Auchan: BATATA AUCHAN 5 KG → BATATA VERMELHA PARA ASSAR 2KG (1,12 € → 1,25 €/kg, +12%)
-- **Cebola** @ Auchan: CEBOLA AUCHAN 2 KG → CEBOLA KG (1,24 € → 1,29 €/kg, +4%)
-- **Maçã** @ Auchan: MAÇÃ GALA ALCOBAÇA IGP AUCHAN 1 KG → MAÇÃ GALA 1.5KG (1,99 € → 1,73 €/kg, -13%)
+- **Azeite virgem extra** @ Continente: Azeite Virgem Extra Selecionado Oliveira da Serra (emb. 2 lt) → Azeite Virgem Extra Continente (emb. 3 lt) (4,64 € → 4,53 €/L, -2%)
+- **Batata** @ Auchan: BATATA VERMELHA PARA ASSAR 2KG → BATATA AUCHAN 5 KG (1,25 € → 1,12 €/kg, -10%)
+- **Cebola** @ Auchan: CEBOLA KG → CEBOLA AUCHAN 2 KG (1,29 € → 1,24 €/kg, -4%)
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 40 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 41 dia(s) registado(s).
