@@ -1,4 +1,4 @@
-# Cabaz de vinhos maduros — 2026-12-26
+# Cabaz de vinhos maduros — 2026-12-27
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -9,7 +9,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
 | **Melhor preço** (loja mais barata em cada produto) | 101,28 € | = 0,0% | = 0,0% | — | ▼ -15,6% |
-| Continente | 128,15 € | ▲ +14,4% | ▲ +16,5% | — | ▲ +1,5% |
+| Continente | 128,15 € | = 0,0% | ▲ +16,5% | — | ▲ +1,5% |
 | Pingo Doce | 101,89 € | = 0,0% | = 0,0% | — | ▼ -19,2% |
 | Auchan | 118,84 € | = 0,0% | ▲ +1,5% | — | ▼ -7,9% |
 
@@ -40,36 +40,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Cabeça de Toiro Reserva tinto (Tejo) — _Cabeça de Toiro Reserva Tejo Vinho Tinto (garrafa 75 cl)_ | Continente | 5,79 € | 9,99 € | ▲ +72,5% |
-| Monte Velho branco (Alentejo) — _Monte Velho Alentejano Vinho Branco (garrafa 75 cl)_ | Continente | 3,99 € | 5,99 € | ▲ +50,2% |
-| Cabriz Colheita Selecionada tinto (Dão) — _Cabriz Colheita Seleccionada Dão Vinho Tinto (garrafa 75 cl)_ | Continente | 3,99 € | 5,69 € | ▲ +42,7% |
-| Crasto tinto (Douro) — _Crasto Douro Vinho Tinto (garrafa 75 cl)_ | Continente | 8,99 € | 11,99 € | ▲ +33,4% |
-| Periquita tinto (Península de Setúbal) — _Periquita Península de Setúbal Vinho Tinto (garrafa 75 cl)_ | Continente | 3,74 € | 4,99 € | ▲ +33,3% |
-| Porta da Ravessa tinto (Alentejo) — _Porta da Ravessa Alentejo Vinho Tinto (garrafa 75 cl)_ | Continente | 2,39 € | 2,69 € | ▲ +12,5% |
-| Esporão Reserva branco (Alentejo) — _Esporão Reserva Biológico Alentejo Vinho Branco (garrafa 75 cl)_ | Continente | 13,99 € | 14,99 € | ▲ +7,2% |
-| Papa Figos tinto (Douro) — _Papa Figos Douro Vinho Tinto (garrafa 75 cl)_ | Continente | 6,35 € | 6,79 € | ▲ +6,8% |
-| Papa Figos branco (Douro) — _Papa Figos Douro Vinho Branco (garrafa 75 cl)_ | Continente | 6,35 € | 6,79 € | ▲ +6,8% |
-| Planalto Reserva branco (Douro) — _Planalto Reserva Douro Vinho Branco (garrafa 75 cl)_ | Continente | 4,49 € | 4,79 € | ▲ +6,7% |
-| Esporão Reserva tinto (Alentejo) — _Esporão Reserva Biológico Alentejo Vinho Tinto (garrafa 75 cl)_ | Continente | 14,99 € | 15,99 € | ▲ +6,7% |
-| Marquês de Marialva Baga Reserva tinto (Bairrada) — _Marquês de Marialva Baga Reserva Bairrada Vinho Tinto (garrafa 75 cl)_ | Continente | 7,49 € | 7,99 € | ▲ +6,6% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-26** (cobertura 48/48 = 100%), comparada com **2026-12-25**.
+Verificação da recolha de **2026-12-27** (cobertura 48/48 = 100%), comparada com **2026-12-26**.
 
-### ⚠️ Variações suspeitas (mais de 30%)
-
-| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
-|---|---|---:|---:|---:|---|
-| Cabeça de Toiro Reserva tinto (Tejo) | Continente | 7,72 €/L | 13,32 €/L | +73% | Cabeça de Toiro Reserva Tejo Vinho Tinto (garrafa 75 cl) ([ver](https://www.continente.pt/produto/cabeca-de-toiro-reserva-tejo-vinho-tinto-6418169.html)) |
-| Monte Velho branco (Alentejo) | Continente | 5,32 €/L | 7,99 €/L | +50% | Monte Velho Alentejano Vinho Branco (garrafa 75 cl) ([ver](https://www.continente.pt/produto/monte-velho-alentejano-vinho-branco-2051006.html)) |
-| Cabriz Colheita Selecionada tinto (Dão) | Continente | 5,32 €/L | 7,59 €/L | +43% | Cabriz Colheita Seleccionada Dão Vinho Tinto (garrafa 75 cl) ([ver](https://www.continente.pt/produto/cabriz-colheita-seleccionada-dao-vinho-tinto-2610397.html)) |
-| Crasto tinto (Douro) | Continente | 11,99 €/L | 15,99 €/L | +33% | Crasto Douro Vinho Tinto (garrafa 75 cl) ([ver](https://www.continente.pt/produto/crasto-douro-vinho-tinto-5372684.html)) |
-| Periquita tinto (Península de Setúbal) | Continente | 4,99 €/L | 6,65 €/L | +33% | Periquita Península de Setúbal Vinho Tinto (garrafa 75 cl) ([ver](https://www.continente.pt/produto/periquita-peninsula-de-setubal-vinho-tinto-2050021.html)) |
-
-Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 25 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 26 dia(s) registado(s).

@@ -1,4 +1,4 @@
-# Cabaz de alimentos base — 2026-12-26
+# Cabaz de alimentos base — 2026-12-27
 
 Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 115,68 € | ▼ -0,2% | ▼ -0,9% | = 0,0% | ▲ +1,1% |
-| Continente | 127,79 € | ▼ -0,9% | ▲ +1,0% | ▲ +6,3% | ▲ +6,0% |
+| **Melhor preço** (loja mais barata em cada produto) | 115,68 € | = 0,0% | ▼ -0,9% | ▲ +0,4% | ▲ +1,1% |
+| Continente | 127,79 € | = 0,0% | ▲ +0,3% | ▲ +6,8% | ▲ +6,0% |
 | Pingo Doce | 124,16 € | = 0,0% | = 0,0% | ▼ -3,7% | ▼ -11,1% |
-| Auchan | 129,03 € | ▼ -0,1% | ▼ -1,2% | ▲ +5,1% | ▲ +6,6% |
+| Auchan | 129,03 € | = 0,0% | ▼ -1,2% | ▲ +5,1% | ▲ +6,6% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 > **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
@@ -35,7 +35,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Pescada congelada (/kg) | [6,99 €](https://www.continente.pt/produto/posta-de-pescada-do-cabo-ultracongelada-8190230.html) | [**5,99 €**](https://www.pingodoce.pt/home/produtos/peixaria/peixe/pescada/pescada-do-pacifico-a-granel-congelada-nossa-peixaria-976776.html) | [**5,99 €**](https://www.auchan.pt/pt/congelados/peixe/peixe-inteiro/pescada-congelada-argentina600900-kg/153443.html) | = 0,0% |
 | Bacalhau (/kg) | [21,99 €](https://www.continente.pt/produto/bacalhau-graudo-1-noruega-seco-2202534.html) | [**19,99 €** 🏷](https://www.pingodoce.pt/home/produtos/peixaria/bacalhau/bacalhau-salgado-seco/bacalhau-graudo-1%C2%AA-noruega-nossa-peixaria-961838.html) | [21,99 €](https://www.auchan.pt/pt/produtos-frescos/peixaria/bacalhau/bacalhau-graudo-noruega-kg/100949.html) | = 0,0% |
 | Atum em óleo (/kg) | [**9,98 €**](https://www.continente.pt/produto/atum-posta-em-oleo-vegetal-continente-8061421.html) | [14,87 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-em-oleo-vegetal-ramirez-914809.html) | [12,36 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-bingo-em-oleo-vegetal-110%2872%29g/3451648.html) | = 0,0% |
-| Batata (/kg) | [**0,90 €** 🏷](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [1,12 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html) | ▼ -19,6% |
+| Batata (/kg) | [**0,90 €** 🏷](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [1,12 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html) | = 0,0% |
 | Cebola (/kg) | [**1,15 €**](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,24 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-auchan-2-kg/3653518.html) | = 0,0% |
 | Cenoura (/kg) | [1,19 €](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [1,00 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [**0,89 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-kg/3374234.html) | = 0,0% |
 | Tomate (/kg) | [**1,69 €**](https://www.continente.pt/produto/tomate-zero-desperdicio-continente-7706614.html) | [2,19 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-alongado--57%2F67-nossa-fruta-e-legumes-46397.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html) | = 0,0% |
@@ -52,23 +52,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Batata — _Batata Zero Desperdício Continente (emb. 4 kg)_ | Continente | 1,12 € | 0,90 € | ▼ -19,6% |
-| Carne de porco (lombo) — _Lombo de Porco sem Osso para Assar Continente (emb. 1,89 kg (aprox.))_ | Continente | 5,29 € | 4,49 € | ▼ -15,1% |
-| Batata — _BATATA AUCHAN 5 KG_ | Auchan | 1,25 € | 1,12 € | ▼ -10,4% |
-| Cebola — _CEBOLA AUCHAN 2 KG_ | Auchan | 1,29 € | 1,24 € | ▼ -3,9% |
-| Azeite virgem extra — _Azeite Virgem Extra Continente (emb. 3 lt)_ | Continente | 4,64 € | 4,53 € | ▼ -2,4% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-26** (cobertura 81/81 = 100%), comparada com **2026-12-25**.
+Verificação da recolha de **2026-12-27** (cobertura 81/81 = 100%), comparada com **2026-12-26**.
 
-### 🔄 Trocas de produto (sem variação suspeita)
-
-- **Azeite virgem extra** @ Continente: Azeite Virgem Extra Selecionado Oliveira da Serra (emb. 2 lt) → Azeite Virgem Extra Continente (emb. 3 lt) (4,64 € → 4,53 €/L, -2%)
-- **Batata** @ Auchan: BATATA VERMELHA PARA ASSAR 2KG → BATATA AUCHAN 5 KG (1,25 € → 1,12 €/kg, -10%)
-- **Cebola** @ Auchan: CEBOLA KG → CEBOLA AUCHAN 2 KG (1,29 € → 1,24 €/kg, -4%)
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 41 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 42 dia(s) registado(s).
