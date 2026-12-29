@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-28
+# Cabaz extra — 2026-12-29
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 142,32 € | ▲ +5,8% | ▲ +3,9% | ▲ +4,9% | ▲ +4,4% |
+| **Melhor preço** (loja mais barata em cada produto) | 142,32 € | = 0,0% | ▲ +3,9% | ▲ +4,9% | ▲ +4,4% |
 | Continente | 161,25 € | = 0,0% | ▲ +0,3% | ▲ +4,1% | ▲ +2,5% |
-| Pingo Doce | 175,23 € | ▼ -4,1% | ▼ -4,1% | ▲ +0,4% | ▼ -13,3% |
-| Auchan | 148,16 € | ▲ +6,2% | ▲ +2,7% | ▲ +1,1% | ▲ +3,5% |
+| Pingo Doce | 175,23 € | = 0,0% | ▼ -4,1% | ▲ +0,4% | ▼ -13,3% |
+| Auchan | 148,16 € | = 0,0% | ▲ +5,2% | ▲ +1,1% | ▲ +3,5% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -34,7 +34,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 | Nabos (/kg) | [**1,75 €** 🏷](https://www.continente.pt/produto/nabo-sem-rama-continente-2076812.html) | [2,19 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/nabos-sem-rama-nossa-fruta-e-legumes-46421.html) | [2,19 €](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/nabo-sem-rama-kg/27205.html) | = 0,0% |
 | Salsa fresca (/kg) | [19,80 €](https://www.continente.pt/produto/salsa-fresca-continente-6690952.html) | [19,80 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/salsa-fresca-pingo-doce-953129.html) | [**13,86 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/ervas-aromaticas/salsa-fresca-kg-produto-local/28536.html) | = 0,0% |
 | Coentros frescos (/kg) | [16,90 €](https://www.continente.pt/produto/coentros-frescos-continente-9024815.html) | [19,80 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/coentros-embalados-pingo-doce-953132.html) | [**13,86 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/ervas-aromaticas/coentros-frescos-kg-produto-local/76062.html) | = 0,0% |
-| Framboesas (/kg) | [19,95 €](https://www.continente.pt/produto/framboesa-continente-7622290.html) | [**17,16 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/framboesas-embaladas-os-nossos-frescos-945079.html) | [17,96 €](https://www.auchan.pt/pt/produtos-frescos/fruta/morangos-e-frutos-silvestres/framboesa-auchan-250-g/3372407.html) | ▲ +84,5% |
+| Framboesas (/kg) | [19,95 €](https://www.continente.pt/produto/framboesa-continente-7622290.html) | [**17,16 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/framboesas-embaladas-os-nossos-frescos-945079.html) | [17,96 €](https://www.auchan.pt/pt/produtos-frescos/fruta/morangos-e-frutos-silvestres/framboesa-auchan-250-g/3372407.html) | = 0,0% |
 | Ervilhas congeladas (/kg) | [1,59 €](https://www.continente.pt/produto/ervilhas-continente-6881807.html) | [1,49 €](https://www.pingodoce.pt/home/produtos/congelados/frutas-e-vegetais/vegetais-congelados/ervilhas-congeladas-pingo-doce-989315.html) | [**1,39 €**](https://www.auchan.pt/pt/congelados/legumes-e-fruta/legumes/ervilhas-auchan-ultracongeladas-1kg/3962191.html) | = 0,0% |
 | Nozes (miolo) (/kg) | [**8,95 €** 🏷](https://www.continente.pt/produto/miolo-de-noz-pedacos-zero-desperdicio-continente-7854271.html) | [20,47 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/miolo-de-noz-seeberger-882118.html) | [10,99 €](https://www.auchan.pt/pt/produtos-frescos/fruta/frutos-secos-e-sementes/miolo-de-noz-frusel-1-kg/3909165.html) | = 0,0% |
 
@@ -42,25 +42,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 ## Maiores variações desde ontem
 
-| Produto | Loja | Ontem | Hoje | Var. |
-|---|---|---:|---:|---:|
-| Framboesas — _FRAMBOESA AUCHAN 250 G_ | Auchan | 9,30 € | 17,96 € | ▲ +93,1% |
-| Nozes (miolo) — _Miolo de Noz Seeberger (0.15 Kg)_ | Pingo Doce | 30,60 € | 20,47 € | ▼ -33,1% |
-| Abóbora — _Abóbora Manteiga Nossa Fruta e Legumes (1.42 Kg)_ | Pingo Doce | 1,49 € | 1,69 € | ▲ +13,4% |
-| Salmão fumado — _Salmão Fumado Fatiado Noruega Pingo Doce (0.2 Kg)_ | Pingo Doce | 29,95 € | 32,45 € | ▲ +8,3% |
+Sem variações (ou ainda só há um dia de histórico).
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-28** (cobertura 54/54 = 100%), comparada com **2026-12-27**.
+Verificação da recolha de **2026-12-29** (cobertura 54/54 = 100%), comparada com **2026-12-28**.
 
-### ⚠️ Variações suspeitas (mais de 30%)
-
-| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
-|---|---|---:|---:|---:|---|
-| Framboesas | Auchan | 9,30 €/kg | 17,96 €/kg | +93% | FRAMBOESAS AGROAGUIAR 300G → **FRAMBOESA AUCHAN 250 G** ([ver](https://www.auchan.pt/pt/produtos-frescos/fruta/morangos-e-frutos-silvestres/framboesa-auchan-250-g/3372407.html)) |
-| Nozes (miolo) | Pingo Doce | 30,60 €/kg | 20,47 €/kg | -33% | Miolo de Noz Seeberger (0.15 Kg) ([ver](https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/miolo-de-noz-seeberger-882118.html)) |
-
-Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 38 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 39 dia(s) registado(s).
