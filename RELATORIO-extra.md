@@ -1,4 +1,4 @@
-# Cabaz extra — 2026-12-30
+# Cabaz extra — 2026-12-31
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 142,32 € | = 0,0% | ▲ +3,9% | ▲ +4,9% | ▲ +4,4% |
-| Continente | 161,03 € | ▼ -0,1% | ▲ +0,2% | ▲ +3,9% | ▲ +2,3% |
-| Pingo Doce | 175,23 € | = 0,0% | ▼ -4,1% | ▲ +0,4% | ▼ -13,3% |
-| Auchan | 148,16 € | = 0,0% | ▲ +5,2% | ▲ +1,1% | ▲ +3,5% |
+| **Melhor preço** (loja mais barata em cada produto) | 142,32 € | = 0,0% | ▲ +2,1% | ▲ +4,3% | ▲ +4,4% |
+| Continente | 162,69 € | ▲ +1,0% | ▲ +1,2% | ▲ +3,7% | ▲ +3,4% |
+| Pingo Doce | 175,23 € | = 0,0% | ▼ -4,1% | ▼ -10,5% | ▼ -13,3% |
+| Auchan | 148,38 € | ▲ +0,1% | ▲ +2,5% | ▲ +1,2% | ▲ +3,6% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -21,9 +21,9 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 |---|---:|---:|---:|---:|
 | Álcool etílico 96% (/L) | [**3,80 €**](https://www.continente.pt/produto/alcool-etilico-96--volume-continente-2060597.html) | [**3,80 €**](https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-de-saude/primeiros-socorros/alcool-etilico-96%25-volume-pingo-doce-753834.html) | [**3,80 €**](https://www.auchan.pt/pt/beleza-e-higiene/cuidados-de-saude/primeiros-socorros/alcool-auchan-etilico-96-volume-250ml/300256.html) | = 0,0% |
 | Gin Gordon's (/L) | [19,99 € 🏷](https://www.continente.pt/produto/gordons-gin-5318884.html) | [**19,84 €** 🏷](https://www.pingodoce.pt/home/produtos/espirituosas/gin-vodka-e-tequila/gin-gordon%27s-gordon%27s-831510.html) | [19,99 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/gin-vodka-e-tequila/gin-gordons-0.70l/2105039.html) | = 0,0% |
-| Sabonete Feno (sólido) (/kg) | [9,42 € 🏷](https://www.continente.pt/produto/sabonete-solido-feno-4784193.html) | [**9,33 €** 🏷](https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/sabonetes/sabonete-solido-pack-4-feno-887877.html) | [10,42 € 🏷](https://www.auchan.pt/pt/beleza-e-higiene/gel-de-banho-e-sabonete/sabonetes/sabonete-solido-regular-feno-de-portugal-4x90-g/1059490.html) | = 0,0% |
+| Sabonete Feno (sólido) (/kg) | [11,08 € 🏷](https://www.continente.pt/produto/sabonete-solido-feno-4784193.html) | [**9,33 €** 🏷](https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/sabonetes/sabonete-solido-pack-4-feno-887877.html) | [10,42 € 🏷](https://www.auchan.pt/pt/beleza-e-higiene/gel-de-banho-e-sabonete/sabonetes/sabonete-solido-regular-feno-de-portugal-4x90-g/1059490.html) | = 0,0% |
 | Iogurte grego natural (/kg) | [**2,25 €**](https://www.continente.pt/produto/iogurte-grego-mythos-natural-continente-7403700.html) | [**2,25 €**](https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-gregos%E2%80%8B/iogurte-grego-natural-pingo-doce-1017720.html) | [**2,25 €**](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/iogurtes/cremosos-gregos/iogurte-grego-auchan-natural-1kg/3356169.html) | = 0,0% |
-| Iogurte grego natural Oikos (4×110 g) (/kg) | [**5,89 €** 🏷](https://www.continente.pt/produto/iogurte-grego-natural-oikos-danone-7214150.html) | [6,11 €](https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pack-4-oikos-danone-1010154.html) | [**5,89 €** 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/iogurtes/cremosos-gregos/iogurte-o%C3%AEkos-danone-grego-natural-4x110g/2116034.html) | = 0,0% |
+| Iogurte grego natural Oikos (4×110 g) (/kg) | [**5,89 €** 🏷](https://www.continente.pt/produto/iogurte-grego-natural-oikos-danone-7214150.html) | [6,11 €](https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pack-4-oikos-danone-1010154.html) | [6,11 € 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/iogurtes/cremosos-gregos/iogurte-o%C3%AEkos-danone-grego-natural-4x110g/2116034.html) | = 0,0% |
 | Salmão fumado (/kg) | [29,95 €](https://www.continente.pt/produto/salmao-fumado-da-noruega-continente-8168167.html) | [32,45 €](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/charcutaria/salmao-fumado-e-especialidades%E2%80%8B/salmao-fumado-fatiado-noruega-pingo-doce-955784.html) | [**24,95 €**](https://www.auchan.pt/pt/produtos-frescos/peixaria/salmao-fumado-ovas-e-preparados/salmao-polegar-fumado-200-gr/2976766.html) | = 0,0% |
 | Becel sabor a manteiga (/kg) | [**8,64 €** 🏷](https://www.continente.pt/produto/creme-vegetal-para-barrar-sabor-a-manteiga-becel-7855605.html) | [**8,64 €** 🏷](https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/creme-vegetal-para-barrar-sabor-a-manteiga-becel-855383.html) | [9,96 € 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/manteiga-cremes-e-margarina/cremes-para-barrar/creme-vegetal-becel-sabor-a-manteiga-225g/3509335.html) | = 0,0% |
 | Courgete (/kg) | [1,99 €](https://www.continente.pt/produto/curgete-verde-continente-2076759.html) | [1,89 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/outros-vegetais/curgete-nossa-fruta-e-legumes-42855.html) | [**1,69 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/curgete-nabicas-nabo-e-grelos/curgete-kg-produto-local/68695.html) | = 0,0% |
@@ -44,13 +44,14 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 18 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Iogurte grego natural Oikos (4×110 g) — _Iogurte Grego Natural Oikos Danone (emb. 440 gr (4 un))_ | Continente | 6,11 € | 5,89 € | ▼ -3,6% |
+| Sabonete Feno (sólido) — _Sabonete Sólido Feno (emb. 4 x 90 gr)_ | Continente | 9,42 € | 11,08 € | ▲ +17,6% |
+| Iogurte grego natural Oikos (4×110 g) — _IOGURTE OÎKOS DANONE GREGO NATURAL 4X110G_ | Auchan | 5,89 € | 6,11 € | ▲ +3,7% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-30** (cobertura 54/54 = 100%), comparada com **2026-12-29**.
+Verificação da recolha de **2026-12-31** (cobertura 54/54 = 100%), comparada com **2026-12-30**.
 
 ✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 40 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/extra.html`](docs/extra.html) · 41 dia(s) registado(s).

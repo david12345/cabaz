@@ -1,4 +1,4 @@
-# Cabaz de alimentos base — 2026-12-30
+# Cabaz de alimentos base — 2026-12-31
 
 Outros cabazes: [Cabaz extra](RELATORIO-extra.md) · [Cabaz de vinhos maduros](RELATORIO-vinhos.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 118,62 € | ▲ +0,4% | ▲ +1,7% | ▲ +3,9% | ▲ +3,7% |
-| Continente | 130,22 € | ▲ +2,7% | ▲ +1,0% | ▲ +8,8% | ▲ +8,0% |
-| Pingo Doce | 136,59 € | = 0,0% | ▲ +10,0% | ▲ +7,8% | ▼ -2,2% |
-| Auchan | 129,15 € | ▲ +0,1% | ▼ -0,8% | ▲ +5,2% | ▲ +6,7% |
+| **Melhor preço** (loja mais barata em cada produto) | 119,48 € | ▲ +0,7% | ▲ +3,1% | ▲ +2,6% | ▲ +4,4% |
+| Continente | 130,22 € | = 0,0% | ▲ +1,0% | ▲ +10,2% | ▲ +8,0% |
+| Pingo Doce | 136,74 € | ▲ +0,1% | ▲ +10,1% | ▼ -2,5% | ▼ -2,1% |
+| Auchan | 129,95 € | ▲ +0,6% | ▲ +0,5% | ▲ +5,8% | ▲ +7,4% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 > **Alteração ao cabaz:** desde 2026-12-03, *Bife da vazia de bovino* substitui *Carne de vaca picada*; antes dessa data os totais usam *Carne de vaca picada*.
@@ -21,7 +21,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Produto | Continente | Pingo Doce | Auchan | Var. dia (melhor) |
 |---|---:|---:|---:|---:|
 | Leite UHT meio-gordo (/L) | [**0,82 €**](https://www.continente.pt/produto/leite-uht-meio-gordo-continente-8952652.html) | [0,85 €](https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-meio-gordo-e-gordo%E2%80%8B/leite-uht-meio-gordo-pingo-doce-48150.html) | [0,85 €](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/leites/leite-uht/leite-uht-auchan-meio-gordo-1l/3010403.html) | = 0,0% |
-| Ovos (classe M/L) (/dúzia) | [2,99 €](https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html) | [3,00 €](https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/ovos-de-solo-classe-m-pingo-doce-889028.html) | [**2,28 €** 🏷](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/ovos/ovos-galinhas-de-gaiola/ovos-iberovo-superovo-classe-m-10un/908429.html) | = 0,0% |
+| Ovos (classe M/L) (/dúzia) | [2,99 €](https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html) | [3,00 €](https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/ovos-de-solo-classe-m-pingo-doce-889028.html) | [**2,88 €**](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/ovos/ovos-galinhas-criadas-no-solo/ovos-galinhas-solo-auchan-classe-m-24un/446856.html) | ▲ +26,3% |
 | Arroz carolino (/kg) | [**0,89 €**](https://www.continente.pt/produto/arroz-carolino-pack-poupanca-continente-8966612.html) | [1,14 € 🏷](https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/arroz/arroz-carolino-saludaes-616259.html) | [1,05 €](https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/arroz/arroz-carolino-vida-auchan-extra-longo-branqueado-cultivamos-o-bom-1kg/561427.html) | = 0,0% |
 | Esparguete (/kg) | [**0,99 €**](https://www.continente.pt/produto/massa-esparguete-pack-poupanca-continente-5253941.html) | [**0,99 €**](https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/massa-esparguete-pack-poupanca-pingo-doce-895467.html) | [**0,99 €**](https://www.auchan.pt/pt/alimentacao/mercearia/arroz-e-massa/esparguete-aletria-e-meadas/esparguete-auchan-1kg/3771753.html) | = 0,0% |
 | Açúcar branco (/kg) | [**0,85 €**](https://www.continente.pt/produto/acucar-branco-pack-poupanca-continente-8037045.html) | [0,89 €](https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/acucar-e-adocante/acucar-branco-granulado-pingo-doce-643460.html) | [0,89 €](https://www.auchan.pt/pt/alimentacao/mercearia/acucar-e-adocante/acucar/acucar-auchan-branco-granulado-1kg/4002491.html) | = 0,0% |
@@ -37,13 +37,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 | Atum em óleo (/kg) | [**9,98 €**](https://www.continente.pt/produto/atum-posta-em-oleo-vegetal-continente-8061421.html) | [25,38 €](https://www.pingodoce.pt/home/produtos/mercearia/conservas/atum/atum-em-oleo-vegetal-ramirez-914809.html) | [12,36 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/atum/atum-bingo-em-oleo-vegetal-110%2872%29g/3451648.html) | = 0,0% |
 | Batata (/kg) | [**0,90 €** 🏷](https://www.continente.pt/produto/batata-zero-desperdicio-continente-7706410.html) | [1,14 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/batata-vermelha-embalada-os-nossos-frescos-694770.html) | [1,12 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/batata-auchan-5-kg/3483252.html) | = 0,0% |
 | Cebola (/kg) | [**1,15 €**](https://www.continente.pt/produto/cebola-zero-desperdicio-continente-3618608.html) | [1,25 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/batatas-cebolas-e-alhos/cebola-embalada-os-nossos-frescos-906515.html) | [1,24 €](https://www.auchan.pt/pt/produtos-frescos/legumes/batatas-alho-e-cebola/cebola-auchan-2-kg/3653518.html) | = 0,0% |
-| Cenoura (/kg) | [1,19 €](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [1,00 €](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [**0,89 €**](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-kg/3374234.html) | = 0,0% |
-| Tomate (/kg) | [5,09 €](https://www.continente.pt/produto/tomate-de-coracao-de-boi-chocolate-continente-8485631.html) | [**2,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-alongado--57%2F67-nossa-fruta-e-legumes-46397.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html) | ▲ +29,6% |
+| Cenoura (/kg) | [1,19 €](https://www.continente.pt/produto/cenoura-continente-2885107.html) | [**1,00 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/cenouras-couves-e-brocolos/cenoura-embalada-os-nossos-frescos-906668.html) | [1,09 €](https://www.auchan.pt/pt/produtos-frescos/legumes/abobora-cenoura-e-alho-frances/cenoura-auchan-cultivamos-o-bom-kg/3374234.html) | ▲ +12,4% |
+| Tomate (/kg) | [5,09 €](https://www.continente.pt/produto/tomate-de-coracao-de-boi-chocolate-continente-8485631.html) | [**2,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/vegetais/tomates-pepinos-e-pimentos/tomate-alongado--57%2F67-nossa-fruta-e-legumes-46397.html) | [2,49 €](https://www.auchan.pt/pt/produtos-frescos/legumes/tomate-pepino-e-pimentos/tomate-kg/294878.html) | = 0,0% |
 | Banana (/kg) | [**1,19 €**](https://www.continente.pt/produto/banana-continente-2597619.html) | [**1,19 €**](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/banana-importada-nossa-fruta-e-legumes-43218.html) | [**1,19 €**](https://www.auchan.pt/pt/produtos-frescos/fruta/banana-e-frutos-tropicais/banana-del-monte-kg/234229.html) | = 0,0% |
 | Maçã (/kg) | [1,89 €](https://www.continente.pt/produto/maca-gala-sem-residuos-de-pesticidas-continente-7683300.html) | [**1,33 €** 🏷](https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/maca-gala-embalada-nossa-fruta-e-legumes-952933.html) | [1,66 €](https://www.auchan.pt/pt/produtos-frescos/fruta/macas-peras-e-uvas/maca-gala-1.5kg/219904.html) | = 0,0% |
 | Iogurte natural (/kg) | [1,49 €](https://www.continente.pt/produto/iogurte-natural-continente-6804954.html) | [**1,39 €**](https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-natural-pack-8-pingo-doce-969872.html) | [1,58 €](https://www.auchan.pt/pt/alimentacao/produtos-lacteos/iogurtes/magros-e-naturais/iogurte-auchan-natural-4x125g/726765.html) | = 0,0% |
 | Queijo flamengo fatiado (/kg) | [**7,11 €** 🏷](https://www.continente.pt/produto/queijo-flamengo-fatiado-campainha-6419166.html) | [**7,11 €** 🏷](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/queijos/queijo-fatiado-e-bola%E2%80%8B/queijo-flamengo-fatiado-campainha-1007091.html) | [**7,11 €**](https://www.auchan.pt/pt/produtos-frescos/queijaria/queijo-fatiado-e-barra/queijo-campainha-flamengo-fatiado-800g/1127256.html) | = 0,0% |
-| Fiambre (/kg) | [7,73 €](https://www.continente.pt/produto/fiambre-da-pa-fatiado-pack-familiar-continente-7458345.html) | [**6,60 €** 🏷](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/charcutaria/fiambre-mortadela-e-chouricao%E2%80%8B/fiambre-corrente-fatias-finas-porminho-981932.html) | [6,75 €](https://www.auchan.pt/pt/produtos-frescos/charcutaria/fiambre-de-porco/fiambre-corrente-polegar-fatias-200g/3679704.html) | = 0,0% |
+| Fiambre (/kg) | [7,73 €](https://www.continente.pt/produto/fiambre-da-pa-fatiado-pack-familiar-continente-7458345.html) | [**6,75 €**](https://www.pingodoce.pt/home/produtos/charcutaria-e-queijos/charcutaria/fiambre-mortadela-e-chouricao%E2%80%8B/fiambre-corrente-fatiado-porminho-725396.html) | [**6,75 €**](https://www.auchan.pt/pt/produtos-frescos/charcutaria/fiambre-de-porco/fiambre-corrente-polegar-fatias-200g/3679704.html) | ▲ +2,3% |
 | Feijão (lata/frasco) (/kg) | [**2,10 €** 🏷](https://www.continente.pt/produto/feijao-preto-cozido-continente-2859762.html) | [2,13 €](https://www.pingodoce.pt/home/produtos/mercearia/conservas/feijao-grao-e-outros/feijao-branco-cozido-em-frasco-pingo-doce-4970.html) | [2,21 €](https://www.auchan.pt/pt/alimentacao/mercearia/conservas/cogumelo-milho-ervilha-feijao-e-outros/feijao-preto-auchan-cozido-820%28520%29g/640417.html) | = 0,0% |
 | Café moído (/kg) | [11,80 €](https://www.continente.pt/produto/cafe-moido-moagem-universal-intenso-int-10-continente-8773239.html) | [11,80 €](https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/cafe-moido-e-grao/cafe-moido-moagem-universal-envolvente-pingo-doce-961052.html) | [**11,77 €**](https://www.auchan.pt/pt/alimentacao/mercearia/cafe-cha-e-infusao/cafe-de-maquina-grao-e-pastilhas/cafe-moido-delta-mistura-peninsular-220-g/3633072.html) | = 0,0% |
 | Pão de forma (/kg) | [**1,52 €**](https://www.continente.pt/produto/pao-de-forma-com-codea-especial-torradas-continente-7157939.html) | [1,70 €](https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pao-embalado/pao-de-forma-e-embalado/pao-de-forma-para-torradas-pingo-doce-1011731.html) | [1,63 €](https://www.auchan.pt/pt/alimentacao/mercearia/tostas-e-pao-embalado/pao-embalado/pao-de-forma-auchan-600g/3930693.html) | = 0,0% |
@@ -54,24 +54,18 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 27 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Tomate — _Tomate de Coração de Boi Chocolate Continente (emb. 450 g)_ | Continente | 1,69 € | 5,09 € | ▲ +201,2% |
-| Iogurte natural — _IOGURTE AUCHAN NATURAL 4X125G_ | Auchan | 1,39 € | 1,58 € | ▲ +13,7% |
+| Ovos (classe M/L) — _OVOS GALINHAS SOLO AUCHAN CLASSE M 24UN_ | Auchan | 2,28 € | 2,88 € | ▲ +26,3% |
+| Cenoura — _CENOURA AUCHAN CULTIVAMOS O BOM KG_ | Auchan | 0,89 € | 1,09 € | ▲ +22,5% |
+| Fiambre — _Fiambre Corrente Fatiado Porminho (0.2 Kg)_ | Pingo Doce | 6,60 € | 6,75 € | ▲ +2,3% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-30** (cobertura 81/81 = 100%), comparada com **2026-12-29**.
-
-### ⚠️ Variações suspeitas (mais de 30%)
-
-| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
-|---|---|---:|---:|---:|---|
-| Tomate | Continente | 1,69 €/kg | 5,09 €/kg | +201% | Tomate Zero Desperdício Continente (emb. 1 kg) → **Tomate de Coração de Boi Chocolate Continente (emb. 450 g)** ([ver](https://www.continente.pt/produto/tomate-de-coracao-de-boi-chocolate-continente-8485631.html)) |
-
-Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+Verificação da recolha de **2026-12-31** (cobertura 81/81 = 100%), comparada com **2026-12-30**.
 
 ### 🔄 Trocas de produto (sem variação suspeita)
 
-- **Iogurte natural** @ Auchan: IOGURTE AUCHAN NATURAL 8X125G → IOGURTE AUCHAN NATURAL 4X125G (1,39 € → 1,58 €/kg, +14%)
+- **Fiambre** @ Pingo Doce: Fiambre Corrente Fatias Finas Porminho (0.15 Kg) → Fiambre Corrente Fatiado Porminho (0.2 Kg) (6,60 € → 6,75 €/kg, +2%)
+- **Ovos (classe M/L)** @ Auchan: OVOS IBEROVO SUPEROVO CLASSE M 10UN → OVOS GALINHAS SOLO AUCHAN CLASSE M 24UN (0,19 € → 0,24 €/un, +26%)
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 45 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/index.html`](docs/index.html) · 46 dia(s) registado(s).
