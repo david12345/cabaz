@@ -1,4 +1,4 @@
-# Cabaz de vinhos maduros — 2026-12-31
+# Cabaz de vinhos maduros — 2027-01-01
 
 Outros cabazes: [Cabaz de alimentos base](RELATORIO.md) · [Cabaz extra](RELATORIO-extra.md) · [Cabaz de cervejas](RELATORIO-cervejas.md)
 
@@ -8,10 +8,10 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 
 | | Hoje | vs ontem | vs 7 dias | vs 30 dias | vs início |
 |---|---:|---:|---:|---:|---:|
-| **Melhor preço** (loja mais barata em cada produto) | 108,45 € | = 0,0% | ▲ +7,1% | — | ▼ -9,7% |
-| Continente | 136,94 € | ▲ +2,2% | ▲ +22,2% | — | ▲ +8,5% |
-| Pingo Doce | 115,86 € | = 0,0% | ▲ +13,7% | — | ▼ -8,1% |
-| Auchan | 118,84 € | = 0,0% | ▼ -1,2% | — | ▼ -7,9% |
+| **Melhor preço** (loja mais barata em cada produto) | 108,45 € | = 0,0% | ▲ +7,1% | ▼ -9,7% | ▼ -9,7% |
+| Continente | 136,94 € | = 0,0% | ▲ +22,2% | ▲ +8,5% | ▲ +8,5% |
+| Pingo Doce | 115,86 € | = 0,0% | ▲ +13,7% | ▼ -8,1% | ▼ -8,1% |
+| Auchan | 119,33 € | ▲ +0,4% | ▲ +0,4% | ▼ -7,5% | ▼ -7,5% |
 
 > Total de loja só aparece quando a loja tem preço para todos os produtos nesse dia (falhas pontuais usam o último preço conhecido).
 
@@ -20,7 +20,7 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 | Produto | Continente | Pingo Doce | Auchan | Var. dia (melhor) |
 |---|---:|---:|---:|---:|
 | Monte Velho tinto (Alentejo) (/garrafa 0,75 L) | [3,99 € 🏷](https://www.continente.pt/produto/monte-velho-alentejano-vinho-tinto-2051005.html) | [**2,95 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-monte-velho-monte-velho-14765.html) | [3,99 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-monte-velho-alentejo-0.75l/22096.html) | = 0,0% |
-| Porta da Ravessa tinto (Alentejo) (/garrafa 0,75 L) | [**2,69 €** 🏷](https://www.continente.pt/produto/porta-da-ravessa-alentejo-vinho-tinto-5337465.html) | [3,19 €](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-porta-da-ravessa-porta-da-ravessa-526044.html) | [**2,69 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-porta-da-ravessa-alentejo-0.75l/31825.html) | = 0,0% |
+| Porta da Ravessa tinto (Alentejo) (/garrafa 0,75 L) | [**2,69 €** 🏷](https://www.continente.pt/produto/porta-da-ravessa-alentejo-vinho-tinto-5337465.html) | [3,19 €](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-porta-da-ravessa-porta-da-ravessa-526044.html) | [3,19 €](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-porta-da-ravessa-alentejo-0.75l/31825.html) | = 0,0% |
 | Marquês de Borba tinto (Alentejo) (/garrafa 0,75 L) | [**5,49 €** 🏷](https://www.continente.pt/produto/marques-de-borba-alentejo-vinho-tinto-4290913.html) | [**5,49 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-marques-de-borba-marques-de-borba-289391.html) | [**5,49 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-marques-de-borba-alentejo-0.75l/371490.html) | = 0,0% |
 | Esporão Reserva tinto (Alentejo) (/garrafa 0,75 L) | [19,99 €](https://www.continente.pt/produto/esporao-reserva-biologico-alentejo-vinho-tinto-5409751.html) | [**11,99 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-esporao-reserva-esporao-62434.html) | [15,99 € 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-esporao-reserva-alentejo-0.75l/22083.html) | = 0,0% |
 | Papa Figos tinto (Douro) (/garrafa 0,75 L) | [**6,79 €** 🏷](https://www.continente.pt/produto/papa-figos-douro-vinho-tinto-4952282.html) | [**6,79 €** 🏷](https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-papa-figos-papa-figos-698741.html) | [**6,79 €** 🏷](https://www.auchan.pt/pt/bebidas-e-garrafeira/garrafeira/vinhos-tintos/vinho-tinto-papa-figos-douro-0.75l/1084890.html) | = 0,0% |
@@ -42,19 +42,13 @@ Preços recolhidos diariamente em Continente, Pingo Doce, Auchan. 16 produtos; c
 
 | Produto | Loja | Ontem | Hoje | Var. |
 |---|---|---:|---:|---:|
-| Porta 6 tinto (Lisboa) — _Porta 6 Lisboa Vinho Tinto (garrafa 75 cl)_ | Continente | 3,99 € | 6,99 € | ▲ +75,2% |
+| Porta da Ravessa tinto (Alentejo) — _VINHO TINTO PORTA DA RAVESSA ALENTEJO 0.75L_ | Auchan | 2,69 € | 3,19 € | ▲ +18,4% |
 
 ## Verificação automática
 
-Verificação da recolha de **2026-12-31** (cobertura 48/48 = 100%), comparada com **2026-12-30**.
+Verificação da recolha de **2027-01-01** (cobertura 48/48 = 100%), comparada com **2026-12-31**.
 
-### ⚠️ Variações suspeitas (mais de 30%)
-
-| Produto | Loja | Antes | Agora | Var. | Produto escolhido |
-|---|---|---:|---:|---:|---|
-| Porta 6 tinto (Lisboa) | Continente | 5,32 €/L | 9,32 €/L | +75% | Porta 6 Lisboa Vinho Tinto (garrafa 75 cl) ([ver](https://www.continente.pt/produto/porta-6-lisboa-vinho-tinto-7243155.html)) |
-
-Uma variação grande é quase sempre uma troca de produto ou um erro de leitura. Confirme no link; se o produto escolhido não for o pretendido, ajuste `incluir`/`excluir` ou fixe o produto com `fixo` em `cabaz.toml`.
+✅ Sem problemas.
 
 ---
-Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 30 dia(s) registado(s).
+Histórico completo: [`data/precos.csv`](data/precos.csv) · Gráfico interativo: [`docs/vinhos.html`](docs/vinhos.html) · 31 dia(s) registado(s).
